@@ -28,8 +28,8 @@ const slides = [
       "Mavic 3E para cartografía y levantamientos; Mavic 3T para inspección térmica. Una línea compacta para capturar los datos que tu operación necesita.",
     image: "/images/enterprise/mavic-3-enterprise-hero.jpg",
     alt: "Drones DJI Mavic 3 Enterprise y sus cámaras",
-    href: "/contacto/",
-    cta: "Consultar la línea Mavic",
+    href: "/dji-enterprise/#mavic-3",
+    cta: "Conocer la línea Mavic",
     caption: "MAVIC 3 ENTERPRISE · CARTOGRAFÍA E INSPECCIÓN",
   },
   {
@@ -47,6 +47,7 @@ const slides = [
     caption: "FJDYNAMICS · AUTOGUIADO AT2 MAX",
   },
 ];
+function HeroHeading({ as: Tag, children, className }: { as: "h1" | "h2"; children: React.ReactNode; className: string }) { return <Tag className={className}>{children}</Tag>; }
 export function HomeHero() {
   const [index, setIndex] = useState(0);
   const [previous, setPrevious] = useState<number | null>(null);
@@ -145,11 +146,11 @@ export function HomeHero() {
                 height="32"
               />
               <p className="eyebrow light">{s.eyebrow}</p>
-              <h1>
+              <HeroHeading className="hero-heading" as={i === 0 ? "h1" : "h2"}>
                 {s.title}
                 <br />
                 <em>{s.emphasis}</em>
-              </h1>
+              </HeroHeading>
               <p>{s.description}</p>
               <div className="actions">
                 <Link href={s.href} className="button">

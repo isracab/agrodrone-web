@@ -67,7 +67,7 @@ export function SiteHeader() {
           ))}
           <Link
             href="/contacto/"
-            className="navigation-contact"
+            className="button button-small navigation-contact"
             aria-current={path.startsWith("/contacto") ? "page" : undefined}
             onClick={() => setOpen(false)}
           >

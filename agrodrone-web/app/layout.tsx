@@ -4,6 +4,7 @@ import { publicPath } from "@/lib/site-path";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { PrivacyControls } from "@/components/privacy-controls";
+import { WhatsAppEvents } from "@/components/whatsapp-events";
 import "./globals.css";
 const origin = process.env.NEXT_PUBLIC_SITE_URL;
 export const metadata: Metadata = {
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     ...(origin
       ? {
           images: [
-            { url: publicPath("/images/agrodrone-og.jpg"), alt: "Agrodrone México" },
+            { url: new URL(publicPath("/images/agrodrone-og.jpg"), origin).href, alt: "Agrodrone México" },
           ],
         }
       : {}),
@@ -43,6 +44,7 @@ export default function RootLayout({
         {children}
         <SiteFooter />
         <PrivacyControls />
+        <WhatsAppEvents />
       </body>
     </html>
   );

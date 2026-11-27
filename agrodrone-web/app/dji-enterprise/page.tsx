@@ -25,6 +25,7 @@ export default function Enterprise() {
           </p>
         </div>
       </section>
+      <section id="mavic-3" className="section container"><p className="eyebrow">DJI ENTERPRISE</p><h2>Línea Mavic 3 Enterprise</h2><p>Mavic 3E para cartografía y levantamientos; Mavic 3T para inspección térmica. Consulta configuración y disponibilidad con nuestros asesores.</p><QuoteLink product="Mavic 3 Enterprise" /></section>
       <nav className="product-nav" aria-label="Equipos DJI Enterprise">
         <div className="container">
           {enterprise.map((p) => (
