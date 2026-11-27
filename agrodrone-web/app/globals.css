@@ -2786,3 +2786,5 @@ body:has(.cookie-banner) .floating-whatsapp { visibility: hidden; }
 .video-category-fjd { height: 70vh; }
 @media (max-width: 800px) { .video-category { height: 500px; } .video-category-fjd { height: max(500px, 70vh); } }
 .video-category .button { color: #112318; background: var(--lime); }
+/* Keep assistive labels inside the horizontally scrollable AT2 comparison. */
+.original-fjd .overflow-x-auto { position: relative; max-width: 100%; }
