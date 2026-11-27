@@ -1,0 +1,74 @@
+{
+  "t100": [
+    {
+      "file": "t100-1.jpg",
+      "source": "https://www-cdn.djiits.com/dps/9a31b79a8183383e1ed81232b6e3df3d.jpg"
+    },
+    {
+      "file": "t100-2.jpg",
+      "source": "https://www-cdn.djiits.com/dps/6bcbb8a696eccd25f239a5434b919fe2.jpg"
+    },
+    {
+      "file": "t100-3.jpg",
+      "source": "https://www-cdn.djiits.com/dps/bae4bf31edc5596294e3d5ced723eaec.jpg"
+    },
+    {
+      "file": "t100-4.jpg",
+      "source": "https://www-cdn.djiits.com/dps/c3a7fb0f69e4017e07ebdd6f12128c98.jpg"
+    }
+  ],
+  "t70p": [
+    {
+      "file": "t70p-1.jpg",
+      "source": "https://www-cdn.djiits.com/dps/8e1c32d8b5129e3f519efeb442abfb45.jpg"
+    },
+    {
+      "file": "t70p-2.jpg",
+      "source": "https://www-cdn.djiits.com/dps/3653080777bdfd7a91ba42f9990f065a.jpg"
+    },
+    {
+      "file": "t70p-3.jpg",
+      "source": "https://www-cdn.djiits.com/dps/68f5f5e1b4f6349f98ec870aab6acb4f.jpg"
+    },
+    {
+      "file": "t70p-4.jpg",
+      "source": "https://www-cdn.djiits.com/dps/b54a357954ce3a39a11e8cf81bcabe54.jpg"
+    }
+  ],
+  "t55": [
+    {
+      "file": "t55-1.jpg",
+      "source": "ZIP original del usuario"
+    },
+    {
+      "file": "t55-2.jpg",
+      "source": "https://www-cdn.djiits.com/dps/8149323fd728d257633b8cd179061043.jpg"
+    },
+    {
+      "file": "t55-3.jpg",
+      "source": "https://www-cdn.djiits.com/dps/f2f595a4785f0363e4f77d7f8a35b7e8.jpg"
+    },
+    {
+      "file": "t55-4.jpg",
+      "source": "https://www-cdn.djiits.com/dps/6952263676888faf9b7560124e26700f.jpg"
+    }
+  ],
+  "t25p": [
+    {
+      "file": "t25p-1.jpg",
+      "source": "https://www-cdn.djiits.com/dps/f716c10ac1e7d3aae6ddb92777caaa3e.jpg"
+    },
+    {
+      "file": "t25p-2.jpg",
+      "source": "https://www-cdn.djiits.com/dps/cef8d7d9185e0697860f6e1c925b1e5c.jpg"
+    },
+    {
+      "file": "t25p-3.jpg",
+      "source": "https://www-cdn.djiits.com/dps/559eea2345ac18b32c001de283aac2cd.jpg"
+    },
+    {
+      "file": "t25p-4.jpg",
+      "source": "https://www-cdn.djiits.com/dps/bb75dfb79d21a4cdb6bcbd42f864290b.jpg"
+    }
+  ]
+}

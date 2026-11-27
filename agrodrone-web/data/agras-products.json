@@ -1,0 +1,306 @@
+[
+  {
+    "id": "t100",
+    "code": "T100",
+    "tagline": "Capacidad para operaciones de gran escala.",
+    "price": 556000,
+    "kit": [
+      "1 dron DJI Agras T100",
+      "3 baterías inteligentes DB2160",
+      "1 generador DJI D14000iE"
+    ],
+    "paragraphs": [
+      "El Agras T100 combina un tanque de pulverización de 100 litros con opciones de esparcido y elevación. Su capacidad permite organizar labores de aplicación en superficies extensas con menos interrupciones para recarga de material.",
+      "Integra LiDAR, visión y radares de ondas milimétricas para apoyar la detección del entorno. Consulta la configuración y los accesorios que requiere tu operación antes de elegir el equipo."
+    ],
+    "specs": [
+      [
+        "Pulverización",
+        "100 L"
+      ],
+      [
+        "Esparcido",
+        "150 L / hasta 100 kg"
+      ],
+      [
+        "Elevación",
+        "Hasta 100 kg"
+      ],
+      [
+        "Caudal estándar",
+        "Hasta 30 L/min"
+      ],
+      [
+        "Tamaño de gota",
+        "50–500 μm"
+      ],
+      [
+        "Temperatura de operación",
+        "0–40 °C"
+      ]
+    ],
+    "features": [
+      [
+        "Aplicación versátil",
+        "Configura el equipo para pulverización, esparcido o elevación, según los accesorios instalados."
+      ],
+      [
+        "Percepción del entorno",
+        "LiDAR, sistema de visión y radares apoyan la detección de obstáculos."
+      ],
+      [
+        "Planificación del trabajo",
+        "Define las rutas y parámetros de aplicación para cada parcela."
+      ]
+    ],
+    "source": "https://ag.dji.com/es/t100",
+    "specSource": "https://ag.dji.com/es/t100/specs",
+    "datasheet": "/fichas/dji-agras-t100.pdf",
+    "images": [
+      {
+        "src": "/images/agriculture/t100-1.jpg",
+        "alt": "DJI Agras T100 — vista del equipo en el campo"
+      },
+      {
+        "src": "/images/agriculture/t100-2.jpg",
+        "alt": "DJI Agras T100 — detalle y operación del equipo"
+      },
+      {
+        "src": "/images/agriculture/t100-3.jpg",
+        "alt": "DJI Agras T100 — aplicación agrícola"
+      },
+      {
+        "src": "/images/agriculture/t100-4.jpg",
+        "alt": "DJI Agras T100 — otra vista del modelo"
+      }
+    ]
+  },
+  {
+    "id": "t70p",
+    "code": "T70P",
+    "tagline": "Versatilidad para distintas jornadas de trabajo.",
+    "price": 438000,
+    "kit": [
+      "1 dron DJI Agras T70P",
+      "3 baterías inteligentes DB2160",
+      "1 generador DJI D14000iE"
+    ],
+    "paragraphs": [
+      "El Agras T70P ofrece un tanque de pulverización de 70 litros y un sistema de esparcido de 100 litros, con carga de hasta 70 kg. Admite elevación de hasta 65 kg con el sistema correspondiente.",
+      "Su Sistema de Seguridad 3.0 combina visión y radares para apoyar la percepción del entorno. Es una alternativa para productores que buscan una plataforma de aplicación adaptable a diferentes tareas."
+    ],
+    "specs": [
+      [
+        "Pulverización",
+        "70 L"
+      ],
+      [
+        "Esparcido",
+        "100 L / hasta 70 kg"
+      ],
+      [
+        "Elevación",
+        "Hasta 65 kg"
+      ],
+      [
+        "Caudal estándar",
+        "Hasta 30 L/min"
+      ],
+      [
+        "Tamaño de gota",
+        "50–500 μm"
+      ],
+      [
+        "Temperatura de operación",
+        "0–40 °C"
+      ]
+    ],
+    "features": [
+      [
+        "Pulverización",
+        "Dos aspersores estándar con caudal de hasta 30 litros por minuto."
+      ],
+      [
+        "Esparcido 4.0",
+        "Alimentación por tornillo sinfín para materiales granulares compatibles."
+      ],
+      [
+        "Operación asistida",
+        "Sistema de visión y radar para apoyar la detección de obstáculos."
+      ]
+    ],
+    "source": "https://ag.dji.com/es/t70p",
+    "specSource": "https://ag.dji.com/es/t70p/specs",
+    "datasheet": "/fichas/dji-agras-t70p.pdf",
+    "images": [
+      {
+        "src": "/images/agriculture/t70p-1.jpg",
+        "alt": "DJI Agras T70P — vista del equipo en el campo"
+      },
+      {
+        "src": "/images/agriculture/t70p-2.jpg",
+        "alt": "DJI Agras T70P — detalle y operación del equipo"
+      },
+      {
+        "src": "/images/agriculture/t70p-3.jpg",
+        "alt": "DJI Agras T70P — aplicación agrícola"
+      },
+      {
+        "src": "/images/agriculture/t70p-4.jpg",
+        "alt": "DJI Agras T70P — otra vista del modelo"
+      }
+    ]
+  },
+  {
+    "id": "t55",
+    "code": "T55",
+    "tagline": "Una nueva generación para tu campo.",
+    "price": 289000,
+    "kit": [
+      "1 dron DJI Agras T55",
+      "3 baterías inteligentes DB1050",
+      "1 generador DJI 8000iE"
+    ],
+    "paragraphs": [
+      "El Agras T55 incorpora un tanque de pulverización de 50 litros, con caudal estándar de hasta 40 litros por minuto. Con el sistema de esparcido DS80L ofrece un depósito de 80 litros y una carga de trabajo de hasta 55 kg.",
+      "Su sistema de visión cuádruple y radar de ondas milimétricas apoyan la percepción del entorno. También admite el sistema de elevación DL100, con carga de trabajo de hasta 40 kg. Los módulos y accesorios se confirman en la cotización."
+    ],
+    "specs": [
+      [
+        "Pulverización",
+        "50 L"
+      ],
+      [
+        "Esparcido",
+        "80 L / hasta 55 kg"
+      ],
+      [
+        "Elevación",
+        "Hasta 40 kg"
+      ],
+      [
+        "Caudal estándar",
+        "Hasta 40 L/min"
+      ],
+      [
+        "Tamaño de gota",
+        "50–500 μm"
+      ],
+      [
+        "Temperatura de operación",
+        "0–40 °C"
+      ]
+    ],
+    "features": [
+      [
+        "Pulverización mejorada",
+        "Dos aspersores estándar y opciones adicionales según el tipo de trabajo."
+      ],
+      [
+        "Visión cuádruple",
+        "Cámaras superiores y FPV ayudan a observar el entorno durante la operación."
+      ],
+      [
+        "Más aplicaciones",
+        "Opciones de esparcido y elevación con los sistemas compatibles."
+      ]
+    ],
+    "source": "https://ag.dji.com/es/t55",
+    "specSource": "https://ag.dji.com/es/t55/specs",
+    "datasheet": "/fichas/dji-agras-t55.pdf",
+    "images": [
+      {
+        "src": "/images/agriculture/t55-1.jpg",
+        "alt": "DJI Agras T55 — vista del equipo en el campo"
+      },
+      {
+        "src": "/images/agriculture/t55-2.jpg",
+        "alt": "DJI Agras T55 — detalle y operación del equipo"
+      },
+      {
+        "src": "/images/agriculture/t55-3.jpg",
+        "alt": "DJI Agras T55 — aplicación agrícola"
+      },
+      {
+        "src": "/images/agriculture/t55-4.jpg",
+        "alt": "DJI Agras T55 — otra vista del modelo"
+      }
+    ]
+  },
+  {
+    "id": "t25p",
+    "code": "T25P",
+    "tagline": "Diseño compacto para una operación flexible.",
+    "price": 283000,
+    "kit": [
+      "1 dron DJI Agras T25P",
+      "3 baterías inteligentes DB800",
+      "1 generador DJI D6000i"
+    ],
+    "paragraphs": [
+      "El Agras T25P combina un diseño compacto y plegable con un tanque de pulverización de 20 litros. Su sistema de esparcido 4.0 dispone de un depósito de 30 litros y admite hasta 25 kg de material compatible.",
+      "Su formato facilita el traslado entre parcelas y el trabajo con un solo operador capacitado. El Sistema de Seguridad 3.0 utiliza visión y radares para apoyar la detección del entorno."
+    ],
+    "specs": [
+      [
+        "Pulverización",
+        "20 L"
+      ],
+      [
+        "Esparcido",
+        "30 L / hasta 25 kg"
+      ],
+      [
+        "Caudal estándar",
+        "Hasta 16 L/min"
+      ],
+      [
+        "Sistema de esparcido",
+        "4.0"
+      ],
+      [
+        "Tamaño de gota",
+        "50–500 μm"
+      ],
+      [
+        "Temperatura de operación",
+        "0–40 °C"
+      ]
+    ],
+    "features": [
+      [
+        "Fácil de transportar",
+        "Estructura plegable para desplazarte entre puntos de trabajo."
+      ],
+      [
+        "Aplicación de sólidos",
+        "Alimentación por tornillo sinfín con carga de hasta 25 kg."
+      ],
+      [
+        "Operación flexible",
+        "Una plataforma compacta para planificar y ejecutar labores agrícolas."
+      ]
+    ],
+    "source": "https://ag.dji.com/es/t25p",
+    "specSource": "https://ag.dji.com/es/t25p/specs",
+    "datasheet": "/fichas/dji-agras-t25p.pdf",
+    "images": [
+      {
+        "src": "/images/agriculture/t25p-1.jpg",
+        "alt": "DJI Agras T25P — vista del equipo en el campo"
+      },
+      {
+        "src": "/images/agriculture/t25p-2.jpg",
+        "alt": "DJI Agras T25P — detalle y operación del equipo"
+      },
+      {
+        "src": "/images/agriculture/t25p-3.jpg",
+        "alt": "DJI Agras T25P — aplicación agrícola"
+      },
+      {
+        "src": "/images/agriculture/t25p-4.jpg",
+        "alt": "DJI Agras T25P — otra vista del modelo"
+      }
+    ]
+  }
+]

@@ -1,0 +1,49 @@
+import type { Metadata, Viewport } from "next";
+import type { CSSProperties } from "react";
+import { publicPath } from "@/lib/site-path";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
+import { PrivacyControls } from "@/components/privacy-controls";
+import "./globals.css";
+const origin = process.env.NEXT_PUBLIC_SITE_URL;
+export const metadata: Metadata = {
+  ...(origin ? { metadataBase: new URL(origin) } : {}),
+  title: {
+    default: "Agrodrone | Tecnología para el campo y la industria",
+    template: "%s | Agrodrone",
+  },
+  description:
+    "Drones DJI Agriculture, soluciones DJI Enterprise y autoguiado FJDynamics. Explora los equipos y cotiza con Agrodrone México.",
+  openGraph: {
+    type: "website",
+    locale: "es_MX",
+    siteName: "Agrodrone",
+    ...(origin
+      ? {
+          images: [
+            { url: publicPath("/images/agrodrone-og.jpg"), alt: "Agrodrone México" },
+          ],
+        }
+      : {}),
+  },
+  icons: { icon: publicPath("/images/agrodrone-favicon.jpg") },
+  robots: { index: !!origin, follow: true },
+};
+export const viewport: Viewport = { themeColor: "#131c18" };
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="es-MX">
+      <body style={{ "--studio-background": `url("${publicPath("/images/neutral-studio.webp")}")` } as CSSProperties}>
+        <a className="skip-link" href="#contenido">
+          Saltar al contenido
+        </a>
+        <SiteHeader />
+        {children}
+        <SiteFooter />
+        <PrivacyControls />
+      </body>
+    </html>
+  );
+}

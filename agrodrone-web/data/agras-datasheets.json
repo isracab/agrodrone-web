@@ -1,0 +1,597 @@
+{
+  "reviewed": "2026-11-27",
+  "models": {
+    "t100": {
+      "weight": "75 kg en pulverización estándar",
+      "mtow": "175 kg (2 aspersores estándar)",
+      "mts": "175 kg",
+      "dimensions": "3220 × 3224 × 975 mm",
+      "folded": "1105 × 1265 × 975 mm",
+      "diagonal": "2330 mm",
+      "prop": "62 pulgadas; compuesto de fibra de carbono",
+      "tank": 100,
+      "load": 100,
+      "flow": 30,
+      "optional": 40,
+      "width": "5 - 13 m",
+      "spreader": "Sistema de esparcido 4.0",
+      "spreadvol": 150,
+      "spreadload": 100,
+      "spreadflow": 400,
+      "spreadwidth": "3 - 10 m",
+      "granules": "0.5 - 10 mm, según tornillo sinfín",
+      "lifting": 100,
+      "battery": "DB2160",
+      "capacity": "41,000 mAh",
+      "voltage": "52 V",
+      "generator": "D14000iE",
+      "charge": "8 - 9 min, de 30 % a 95 %",
+      "wind": "< 6 m/s",
+      "sensors": "LiDAR, sistema de visión y radares de ondas milimétricas",
+      "sensorcopy": "El LiDAR se combina con cámaras de visión y radares para observar el entorno desde distintas direcciones. La cámara FPV ofrece una vista de vuelo a color. La fusión de sensores apoya la detección de obstáculos y el seguimiento del terreno; su alcance efectivo depende de la luz, el clima y las características del objeto.",
+      "focus": "Capacidad y logística para superficies extensas.",
+      "photos": [
+        {
+          "src": "/images/agriculture/datasheets/t100-1.jpg",
+          "caption": "Aplicación en cultivo",
+          "source": "https://www-cdn.djiits.com/dps/9a31b79a8183383e1ed81232b6e3df3d.jpg",
+          "page": "https://ag.dji.com/es/t100"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t100-2.jpg",
+          "caption": "Pulverización en operación",
+          "source": "https://www-cdn.djiits.com/dps/6bcbb8a696eccd25f239a5434b919fe2.jpg",
+          "page": "https://ag.dji.com/es/t100"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t100-3.jpg",
+          "caption": "Trabajo sobre el campo",
+          "source": "https://www-cdn.djiits.com/dps/c761336c57810a4cd38ee0f2b259e69a.jpg",
+          "page": "https://ag.dji.com/es/t100"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t100-4.jpg",
+          "caption": "Elevación de carga",
+          "source": "https://www-cdn.djiits.com/dps/bae4bf31edc5596294e3d5ced723eaec.jpg",
+          "page": "https://ag.dji.com/es/t100"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t100-5.jpg",
+          "caption": "Vista de la plataforma",
+          "source": "https://www-cdn.djiits.com/dps/c3a7fb0f69e4017e07ebdd6f12128c98.jpg",
+          "page": "https://ag.dji.com/es/t100"
+        }
+      ],
+      "spraying": "El depósito de 100 litros admite una carga de trabajo de hasta 100 kg. Los dos aspersores estándar alcanzan un caudal máximo de 30 L/min. Con la configuración opcional de cuatro aspersores, DJI especifica hasta 40 L/min. El tamaño de gota puede ajustarse en el intervalo de 50 a 500 μm para configurar la aplicación según la labor.",
+      "spreading": "El Sistema de esparcido 4.0 combina un depósito de 150 litros con una carga máxima de 100 kg. La alimentación por tornillo sinfín lleva el material al disco centrífugo. DJI indica una descarga máxima de 400 kg/min con fertilizante compuesto; este valor cambia según el producto y la configuración. El volumen del depósito y el peso permitido son límites diferentes.",
+      "thirdTitle": "Elevación de carga",
+      "thirdCopy": "Con el sistema de elevación compatible instalado, la capacidad máxima declarada es de 100 kg. El cable estándar mide 10 m y DJI recomienda longitudes de 10 a 15 m. La carga debe respetar la recomendación de la aplicación; la capacidad indicada incluye los elementos de sujeción según las notas del fabricante. Este sistema se confirma como accesorio para la configuración elegida.",
+      "airframe": [
+        [
+          "Peso de referencia",
+          "75 kg en pulverización estándar"
+        ],
+        [
+          "Despegue máx. en pulverización",
+          "175 kg (2 aspersores estándar)"
+        ],
+        [
+          "Despegue máx. en esparcido",
+          "175 kg"
+        ],
+        [
+          "Dimensiones desplegado",
+          "3220 × 3224 × 975 mm"
+        ],
+        [
+          "Dimensiones plegado",
+          "1105 × 1265 × 975 mm"
+        ],
+        [
+          "Diagonal entre ejes",
+          "2330 mm"
+        ],
+        [
+          "Hélices",
+          "62 pulgadas; compuesto de fibra de carbono"
+        ]
+      ],
+      "applicationSpecs": [
+        [
+          "Depósito / carga de pulverización",
+          "100 L / 100 kg"
+        ],
+        [
+          "Caudal máx., estándar / opcional",
+          "30 L/min (2) / 40 L/min (4 aspersores)"
+        ],
+        [
+          "Tamaño de gota",
+          "50 - 500 μm"
+        ],
+        [
+          "Anchura efectiva de pulverización",
+          "5 - 13 m"
+        ],
+        [
+          "Depósito / carga de esparcido",
+          "150 L / 100 kg"
+        ],
+        [
+          "Descarga máx. de esparcido",
+          "400 kg/min (fertilizante compuesto)"
+        ],
+        [
+          "Anchura efectiva de esparcido",
+          "3 - 10 m"
+        ],
+        [
+          "Material granular compatible",
+          "0.5 - 10 mm, según tornillo sinfín"
+        ]
+      ],
+      "energy": [
+        [
+          "Batería del kit",
+          "DJI DB2160"
+        ],
+        [
+          "Capacidad / tensión nominal",
+          "41,000 mAh / 52 V"
+        ],
+        [
+          "Generador de referencia",
+          "DJI D14000iE"
+        ],
+        [
+          "Tiempo de carga publicado",
+          "8 - 9 min, de 30 % a 95 %"
+        ]
+      ]
+    },
+    "t70p": {
+      "weight": "56 kg con batería DB2160; 52 kg con DB1580",
+      "mtow": "126 kg con DB2160 y 2 aspersores",
+      "mts": "130 kg con batería DB2160",
+      "dimensions": "3200 × 3520 × 960 mm",
+      "folded": "1160 × 900 × 960 mm",
+      "diagonal": "2440 mm",
+      "prop": "62 pulgadas; compuesto de fibra de carbono",
+      "tank": 70,
+      "load": 70,
+      "flow": 30,
+      "optional": 40,
+      "width": "4 - 11 m",
+      "spreader": "Sistema de esparcido 4.0",
+      "spreadvol": 100,
+      "spreadload": 70,
+      "spreadflow": 400,
+      "spreadwidth": "3 - 10 m",
+      "granules": "0.5 - 10 mm, según tornillo sinfín",
+      "lifting": 65,
+      "battery": "DB2160",
+      "capacity": "41,000 mAh",
+      "voltage": "52 V",
+      "generator": "D14000iE",
+      "charge": "8 - 9 min, de 30 % a 95 %",
+      "wind": "< 6 m/s",
+      "sensors": "Sistema de visión triple y radares de ondas milimétricas",
+      "sensorcopy": "El Sistema de Seguridad 3.0 utiliza visión triple y radares para asistir la percepción del entorno. La interfaz puede mostrar información de obstáculos durante el vuelo. El seguimiento del terreno y las funciones de desvío ayudan a gestionar la ruta, dentro de sus condiciones de funcionamiento y con supervisión del operador.",
+      "focus": "Tres tipos de aplicación en una misma plataforma.",
+      "photos": [
+        {
+          "src": "/images/agriculture/datasheets/t70p-1.jpg",
+          "caption": "Pulverización en operación",
+          "source": "https://www-cdn.djiits.com/dps/3653080777bdfd7a91ba42f9990f065a.jpg",
+          "page": "https://ag.dji.com/es/t70p"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t70p-2.jpg",
+          "caption": "Vista de la plataforma",
+          "source": "https://www-cdn.djiits.com/dps/37a0aa167a858fc4466f64b8a3c136f2.jpg",
+          "page": "https://ag.dji.com/es/t70p"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t70p-3.jpg",
+          "caption": "Elevación de carga",
+          "source": "https://www-cdn.djiits.com/dps/68f5f5e1b4f6349f98ec870aab6acb4f.jpg",
+          "page": "https://ag.dji.com/es/t70p"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t70p-4.jpg",
+          "caption": "Detalle del esparcidor",
+          "source": "https://www-cdn.djiits.com/dps/f3bd80dc8580b6f67eb0fd534c7bcc5b.jpg",
+          "page": "https://ag.dji.com/es/t70p"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t70p-5.jpg",
+          "caption": "Vista del equipo",
+          "source": "https://www-cdn.djiits.com/dps/b54a357954ce3a39a11e8cf81bcabe54.jpg",
+          "page": "https://ag.dji.com/es/t70p"
+        }
+      ],
+      "spraying": "El depósito de 70 litros admite una carga de trabajo de hasta 70 kg. Los dos aspersores estándar alcanzan un caudal máximo de 30 L/min. Con la configuración opcional de cuatro aspersores, DJI especifica hasta 40 L/min. El tamaño de gota puede ajustarse en el intervalo de 50 a 500 μm para configurar la aplicación según la labor.",
+      "spreading": "El Sistema de esparcido 4.0 combina un depósito de 100 litros con una carga máxima de 70 kg. La alimentación por tornillo sinfín lleva el material al disco centrífugo. DJI indica una descarga máxima de 400 kg/min con fertilizante compuesto; este valor cambia según el producto y la configuración. El volumen del depósito y el peso permitido son límites diferentes.",
+      "thirdTitle": "Elevación de carga",
+      "thirdCopy": "Con el sistema de elevación compatible instalado, la capacidad máxima declarada es de 65 kg. El cable estándar mide 10 m y DJI recomienda longitudes de 10 a 15 m. La carga debe respetar la recomendación de la aplicación; la capacidad indicada incluye los elementos de sujeción según las notas del fabricante. Este sistema se confirma como accesorio para la configuración elegida.",
+      "airframe": [
+        [
+          "Peso de referencia",
+          "56 kg con batería DB2160; 52 kg con DB1580"
+        ],
+        [
+          "Despegue máx. en pulverización",
+          "126 kg con DB2160 y 2 aspersores"
+        ],
+        [
+          "Despegue máx. en esparcido",
+          "130 kg con batería DB2160"
+        ],
+        [
+          "Dimensiones desplegado",
+          "3200 × 3520 × 960 mm"
+        ],
+        [
+          "Dimensiones plegado",
+          "1160 × 900 × 960 mm"
+        ],
+        [
+          "Diagonal entre ejes",
+          "2440 mm"
+        ],
+        [
+          "Hélices",
+          "62 pulgadas; compuesto de fibra de carbono"
+        ]
+      ],
+      "applicationSpecs": [
+        [
+          "Depósito / carga de pulverización",
+          "70 L / 70 kg"
+        ],
+        [
+          "Caudal máx., estándar / opcional",
+          "30 L/min (2) / 40 L/min (4 aspersores)"
+        ],
+        [
+          "Tamaño de gota",
+          "50 - 500 μm"
+        ],
+        [
+          "Anchura efectiva de pulverización",
+          "4 - 11 m"
+        ],
+        [
+          "Depósito / carga de esparcido",
+          "100 L / 70 kg"
+        ],
+        [
+          "Descarga máx. de esparcido",
+          "400 kg/min (fertilizante compuesto)"
+        ],
+        [
+          "Anchura efectiva de esparcido",
+          "3 - 10 m"
+        ],
+        [
+          "Material granular compatible",
+          "0.5 - 10 mm, según tornillo sinfín"
+        ]
+      ],
+      "energy": [
+        [
+          "Batería del kit",
+          "DJI DB2160"
+        ],
+        [
+          "Capacidad / tensión nominal",
+          "41,000 mAh / 52 V"
+        ],
+        [
+          "Generador de referencia",
+          "DJI D14000iE"
+        ],
+        [
+          "Tiempo de carga publicado",
+          "8 - 9 min, de 30 % a 95 %"
+        ]
+      ]
+    },
+    "t55": {
+      "weight": "45 kg con DB1050 y 2 aspersores; 48.4 kg con DB1580",
+      "mtow": "95 kg con DB1050 y 2 aspersores",
+      "mts": "104 kg con batería DB1050",
+      "dimensions": "3190 × 3570 × 934 mm",
+      "folded": "1120 × 896 × 934 mm",
+      "diagonal": "2415 mm",
+      "prop": "62 pulgadas; compuesto de fibra de carbono",
+      "tank": 50,
+      "load": 50,
+      "flow": 40,
+      "optional": 50,
+      "width": "4 - 11 m",
+      "spreader": "Sistema de esparcido DS80L",
+      "spreadvol": 80,
+      "spreadload": 55,
+      "spreadflow": 400,
+      "spreadwidth": "3 - 10 m",
+      "granules": "0.5 - 10 mm, según tornillo sinfín",
+      "lifting": 40,
+      "battery": "DB1050",
+      "capacity": "20,000 mAh",
+      "voltage": "52.5 V",
+      "generator": "D8000iE",
+      "charge": "8 - 9 min, de 30 % a 95 %",
+      "wind": "6 m/s",
+      "sensors": "Sistema de visión, cámara FPV y radares de ondas milimétricas",
+      "sensorcopy": "Las cámaras de visión, la cámara FPV y los radares asisten la observación del entorno y el seguimiento del terreno. La información de percepción apoya la planificación del vuelo y el desvío de obstáculos. La ficha de DJI especifica requisitos de iluminación, textura de la escena y limpieza de sensores para estas funciones.",
+      "focus": "Alto caudal de aplicación en un formato transportable.",
+      "photos": [
+        {
+          "src": "/images/agriculture/datasheets/t55-1.jpg",
+          "caption": "Vista del equipo",
+          "source": "https://www-cdn.djiits.com/dps/ea7872dbb23c98b5933ae810e7afa459.jpg",
+          "page": "https://ag.dji.com/es/t55"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t55-2.jpg",
+          "caption": "Transporte y preparación",
+          "source": "https://www-cdn.djiits.com/dps/8149323fd728d257633b8cd179061043.jpg",
+          "page": "https://ag.dji.com/es/t55"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t55-3.jpg",
+          "caption": "Vista de la plataforma",
+          "source": "https://www-cdn.djiits.com/dps/bfb89603342f5d982f4ac05eb3e9d432.jpg",
+          "page": "https://ag.dji.com/es/t55"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t55-4.jpg",
+          "caption": "Aplicación en cultivo",
+          "source": "https://www-cdn.djiits.com/dps/f2f595a4785f0363e4f77d7f8a35b7e8.jpg",
+          "page": "https://ag.dji.com/es/t55"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t55-5.jpg",
+          "caption": "Pulverización en operación",
+          "source": "https://www-cdn.djiits.com/dps/3ee5acba2f81bc03c42d96d089b08d65.jpg",
+          "page": "https://ag.dji.com/es/t55"
+        }
+      ],
+      "spraying": "El depósito de 50 litros admite una carga de trabajo de hasta 50 kg. Los dos aspersores estándar alcanzan un caudal máximo de 40 L/min. Con la configuración opcional de cuatro aspersores, DJI especifica hasta 50 L/min. El tamaño de gota puede ajustarse en el intervalo de 50 a 500 μm para configurar la aplicación según la labor.",
+      "spreading": "El Sistema de esparcido DS80L combina un depósito de 80 litros con una carga máxima de 55 kg. La alimentación por tornillo sinfín lleva el material al disco centrífugo. DJI indica una descarga máxima de 400 kg/min con fertilizante compuesto; este valor cambia según el producto y la configuración. El volumen del depósito y el peso permitido son límites diferentes.",
+      "thirdTitle": "Elevación de carga",
+      "thirdCopy": "Con el sistema de elevación compatible instalado, la capacidad máxima declarada es de 40 kg. El cable estándar mide 10 m y DJI recomienda longitudes de 10 a 15 m. La carga debe respetar la recomendación de la aplicación; la capacidad indicada incluye los elementos de sujeción según las notas del fabricante. Este sistema se confirma como accesorio para la configuración elegida.",
+      "airframe": [
+        [
+          "Peso de referencia",
+          "45 kg con DB1050 y 2 aspersores; 48.4 kg con DB1580"
+        ],
+        [
+          "Despegue máx. en pulverización",
+          "95 kg con DB1050 y 2 aspersores"
+        ],
+        [
+          "Despegue máx. en esparcido",
+          "104 kg con batería DB1050"
+        ],
+        [
+          "Dimensiones desplegado",
+          "3190 × 3570 × 934 mm"
+        ],
+        [
+          "Dimensiones plegado",
+          "1120 × 896 × 934 mm"
+        ],
+        [
+          "Diagonal entre ejes",
+          "2415 mm"
+        ],
+        [
+          "Hélices",
+          "62 pulgadas; compuesto de fibra de carbono"
+        ]
+      ],
+      "applicationSpecs": [
+        [
+          "Depósito / carga de pulverización",
+          "50 L / 50 kg"
+        ],
+        [
+          "Caudal máx., estándar / opcional",
+          "40 L/min (2) / 50 L/min (4 aspersores)"
+        ],
+        [
+          "Tamaño de gota",
+          "50 - 500 μm"
+        ],
+        [
+          "Anchura efectiva de pulverización",
+          "4 - 11 m"
+        ],
+        [
+          "Depósito / carga de esparcido",
+          "80 L / 55 kg"
+        ],
+        [
+          "Descarga máx. de esparcido",
+          "400 kg/min (fertilizante compuesto)"
+        ],
+        [
+          "Anchura efectiva de esparcido",
+          "3 - 10 m"
+        ],
+        [
+          "Material granular compatible",
+          "0.5 - 10 mm, según tornillo sinfín"
+        ]
+      ],
+      "energy": [
+        [
+          "Batería del kit",
+          "DJI DB1050"
+        ],
+        [
+          "Capacidad / tensión nominal",
+          "20,000 mAh / 52.5 V"
+        ],
+        [
+          "Generador de referencia",
+          "DJI D8000iE"
+        ],
+        [
+          "Tiempo de carga publicado",
+          "8 - 9 min, de 30 % a 95 %"
+        ]
+      ]
+    },
+    "t25p": {
+      "weight": "33 kg con batería; 26 kg sin batería (pulverización)",
+      "mtow": "53 kg",
+      "mts": "60 kg",
+      "dimensions": "2650 × 2700 × 820 mm (pulverización)",
+      "folded": "1120 × 700 × 850 mm",
+      "diagonal": "1970 mm",
+      "prop": "50 pulgadas; nailon con fibra de carbono",
+      "tank": 20,
+      "load": 20,
+      "flow": 16,
+      "optional": 24,
+      "width": "4 - 7 m, a 3 m sobre el cultivo",
+      "spreader": "Sistema de esparcido 4.0",
+      "spreadvol": 30,
+      "spreadload": 25,
+      "spreadflow": 190,
+      "spreadwidth": "3 - 8 m",
+      "granules": "Gránulos secos de 0.5 - 5 mm",
+      "lifting": null,
+      "battery": "DB800",
+      "capacity": "15,500 mAh",
+      "voltage": "52.22 V",
+      "generator": "D6000i",
+      "charge": "9 - 12 min para una carga completa",
+      "wind": "< 6 m/s",
+      "sensors": "Sistema de visión triple y radares de ondas milimétricas",
+      "sensorcopy": "El Sistema de Seguridad 3.0 incorpora visión triple, radares y cámara FPV a color con visión nocturna. Estos componentes asisten la observación del vuelo, la detección de obstáculos y el seguimiento del terreno. Su desempeño depende del entorno; la vista de cámara y la asistencia automática mantienen al operador como responsable de la supervisión.",
+      "focus": "Movilidad y operación flexible entre parcelas.",
+      "photos": [
+        {
+          "src": "/images/agriculture/datasheets/t25p-1.jpg",
+          "caption": "Aplicación en cultivo",
+          "source": "https://www-cdn.djiits.com/dps/f716c10ac1e7d3aae6ddb92777caaa3e.jpg",
+          "page": "https://ag.dji.com/es/t25p"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t25p-2.jpg",
+          "caption": "Pulverización",
+          "source": "https://www-cdn.djiits.com/dps/559eea2345ac18b32c001de283aac2cd.jpg",
+          "page": "https://ag.dji.com/es/t25p"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t25p-3.jpg",
+          "caption": "Trabajo en campo",
+          "source": "https://www-cdn.djiits.com/dps/fb3c54c2b95f45d0f2be1c560ac05d68.jpg",
+          "page": "https://ag.dji.com/es/t25p"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t25p-4.jpg",
+          "caption": "Vista aérea del equipo",
+          "source": "https://www-cdn.djiits.com/dps/2cbf33684ad0c70c9ccf27f674b422d2.jpg",
+          "page": "https://ag.dji.com/es/t25p"
+        },
+        {
+          "src": "/images/agriculture/datasheets/t25p-5.jpg",
+          "caption": "Esparcido en operación",
+          "source": "https://www-cdn.djiits.com/dps/bb75dfb79d21a4cdb6bcbd42f864290b.jpg",
+          "page": "https://ag.dji.com/es/t25p"
+        }
+      ],
+      "spraying": "El depósito de 20 litros admite una carga de trabajo de hasta 20 kg. Los dos aspersores estándar alcanzan un caudal máximo de 16 L/min. Con la configuración opcional de cuatro aspersores, DJI especifica hasta 24 L/min. El tamaño de gota puede ajustarse en el intervalo de 50 a 500 μm para configurar la aplicación según la labor.",
+      "spreading": "El Sistema de esparcido 4.0 combina un depósito de 30 litros con una carga máxima de 25 kg. La alimentación por tornillo sinfín lleva el material al disco centrífugo. DJI indica una descarga máxima de 190 kg/min con fertilizante compuesto; este valor cambia según el producto y la configuración. El volumen del depósito y el peso permitido son límites diferentes.",
+      "thirdTitle": "Transporte y operación en parcela",
+      "thirdCopy": "El diseño plegable facilita el traslado y la preparación entre puntos de trabajo. DJI presenta el modelo para operación con un solo piloto capacitado, con despegue con un toque, cartografía aérea automática y asistencia para desviar obstáculos. Las funciones disponibles dependen de la configuración y de las condiciones de la misión.",
+      "airframe": [
+        [
+          "Peso de referencia",
+          "33 kg con batería; 26 kg sin batería (pulverización)"
+        ],
+        [
+          "Despegue máx. en pulverización",
+          "53 kg"
+        ],
+        [
+          "Despegue máx. en esparcido",
+          "60 kg"
+        ],
+        [
+          "Dimensiones desplegado",
+          "2650 × 2700 × 820 mm (pulverización)"
+        ],
+        [
+          "Dimensiones plegado",
+          "1120 × 700 × 850 mm"
+        ],
+        [
+          "Diagonal entre ejes",
+          "1970 mm"
+        ],
+        [
+          "Hélices",
+          "50 pulgadas; nailon con fibra de carbono"
+        ]
+      ],
+      "applicationSpecs": [
+        [
+          "Depósito / carga de pulverización",
+          "20 L / 20 kg"
+        ],
+        [
+          "Caudal máx., estándar / opcional",
+          "16 L/min (2) / 24 L/min (4 aspersores)"
+        ],
+        [
+          "Tamaño de gota",
+          "50 - 500 μm"
+        ],
+        [
+          "Anchura efectiva de pulverización",
+          "4 - 7 m, a 3 m sobre el cultivo"
+        ],
+        [
+          "Depósito / carga de esparcido",
+          "30 L / 25 kg"
+        ],
+        [
+          "Descarga máx. de esparcido",
+          "190 kg/min (fertilizante compuesto)"
+        ],
+        [
+          "Anchura efectiva de esparcido",
+          "3 - 8 m"
+        ],
+        [
+          "Material granular compatible",
+          "Gránulos secos de 0.5 - 5 mm"
+        ]
+      ],
+      "energy": [
+        [
+          "Batería del kit",
+          "DJI DB800"
+        ],
+        [
+          "Capacidad / tensión nominal",
+          "15,500 mAh / 52.22 V"
+        ],
+        [
+          "Generador de referencia",
+          "DJI D6000i"
+        ],
+        [
+          "Tiempo de carga publicado",
+          "9 - 12 min para una carga completa"
+        ]
+      ]
+    }
+  }
+}
