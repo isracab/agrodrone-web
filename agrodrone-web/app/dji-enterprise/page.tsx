@@ -1,3 +1,6 @@
+import { AdditionalProduct } from "@/components/additional-product";
+import { VideoCategoryHero } from "@/components/video-category-hero";
+import videos from "@/data/category-videos.json";
 import type { Metadata } from "next";
 import { enterpriseGalleryDescriptions } from "@/lib/enterprise-galleries";
 import { enterprise } from "@/lib/catalog";
@@ -11,23 +14,11 @@ export const metadata: Metadata = {
 export default function Enterprise() {
   return (
     <main id="contenido">
-      <section className="category-hero dark">
+      <VideoCategoryHero brand="dji-enterprise" variant="enterprise" video={videos.enterprise.video} poster="/images/enterprise/matrice-5t-hq-1.jpg" title="Una misión. La solución precisa." description="Herramientas aéreas para observar, medir y tomar decisiones. Explora nuestra selección para trabajo profesional." href="#equipos-enterprise" cta="Conocer los equipos" />
+
+      <nav id="equipos-enterprise" className="product-nav" aria-label="Equipos DJI Enterprise">
         <div className="container">
-          <p className="eyebrow light">DJI ENTERPRISE</p>
-          <h1>
-            Una misión.
-            <br />
-            La solución precisa.
-          </h1>
-          <p>
-            Herramientas aéreas para observar, medir y tomar decisiones. Explora
-            nuestra selección para trabajo profesional.
-          </p>
-        </div>
-      </section>
-      <section id="mavic-3" className="section container"><p className="eyebrow">DJI ENTERPRISE</p><h2>Línea Mavic 3 Enterprise</h2><p>Mavic 3E para cartografía y levantamientos; Mavic 3T para inspección térmica. Consulta configuración y disponibilidad con nuestros asesores.</p><QuoteLink product="Mavic 3 Enterprise" /></section>
-      <nav className="product-nav" aria-label="Equipos DJI Enterprise">
-        <div className="container">
+          <a href="#mavic-3">Mavic 3 Enterprise</a>
           {enterprise.map((p) => (
             <a href={"#" + p.id} key={p.id}>
               {p.upcoming ? "Próximamente: " : ""}
@@ -36,6 +27,7 @@ export default function Enterprise() {
           ))}
         </div>
       </nav>
+      <section id="mavic-3" className="container"><div className="section-heading mavic-heading"><div><p className="eyebrow">DOS HERRAMIENTAS PARA TU MISIÓN</p><h2>Línea Mavic 3 Enterprise</h2></div><p>Compara Mavic 3E y Mavic 3T: fotos, capacidades y fichas técnicas descargables.</p></div><AdditionalProduct id="dji-mavic-3e" /><AdditionalProduct id="dji-mavic-3t" /></section>
       <div className="container">
         {enterprise.map((p) => (
           <section

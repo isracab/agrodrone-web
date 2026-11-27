@@ -2753,3 +2753,36 @@ body:has(.cookie-banner) .floating-whatsapp { visibility: hidden; }
 @media (max-width: 360px) { .site-footer .footer-contacts a { font-size: .8rem; gap: 5px; } }
 /* Portrait field photographs keep the aircraft above the crop's center. */
 #t25p .gallery-slide img { object-position: center top; }
+
+.video-category { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; min-height: 520px; }
+.video-category-fjd { min-height: 70vh; }
+.video-category-poster, .video-category-media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -3; }
+.video-category-media { z-index: -2; }
+.video-category-shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #07130fea 0%, #07130fc2 43%, #07130f45 100%), linear-gradient(0deg, #07130fba, transparent 60%); }
+.video-category-copy { padding-bottom: 50px; }
+.video-category-logo { display: block; width: clamp(230px, 26vw, 350px); height: 70px; object-fit: contain; object-position: left center; margin: 0 0 24px; filter: drop-shadow(0 3px 12px #000c); }
+.video-category h1 { max-width: 950px; text-shadow: 0 3px 18px #0009; }
+.video-category p { text-shadow: 0 2px 8px #000; color: #f1f5ee !important; }
+.video-category-controls { position: absolute; left: 0; right: 0; bottom: 20px; display: flex; align-items: center; gap: 20px; }
+.video-playback { border: 1px solid #a6b5aa; color: white; background: #102219ba; border-radius: 999px; padding: 9px 16px; font: inherit; font-size: .875rem; cursor: pointer; min-height: 44px; }
+.video-category-controls a { font-size: .875rem; text-decoration: underline; text-underline-offset: 4px; color: white; }
+.additional-product { align-items: start; }
+.additional-feature h3 { font-size: 1.25rem; margin: 24px 0 9px; }
+.additional-feature p { font-size: 1rem; }
+.additional-specs { grid-column: 1 / -1; width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 1px solid #35493a; border-radius: 12px; overflow: hidden; margin: 0; }
+.additional-specs > div { padding: 18px 22px; background: #18271d; border-bottom: 1px solid #35493a; }
+.additional-specs dt { color: #b5c8b4; font-size: .875rem; margin-bottom: 6px; }
+.additional-specs dd { margin: 0; color: #eff5e9; font-weight: 600; }
+.mavic-heading { padding-top: 65px; margin-bottom: 0; }
+@media (max-width: 800px) {
+ .video-category { min-height: 500px; }
+ .video-category-logo { height: 52px; margin-bottom: 20px; }
+ .video-category .video-category-copy { padding-bottom: 65px; }
+ .video-category h1 { font-size: clamp(2.3rem, 8vw, 4rem); }
+ .additional-specs { grid-template-columns: minmax(0, 1fr); }
+}
+/* Preserve the category banner frame while replacing the background media. */
+.video-category { height: 520px; padding-top: 0; padding-bottom: 0; }
+.video-category-fjd { height: 70vh; }
+@media (max-width: 800px) { .video-category { height: 500px; } .video-category-fjd { height: max(500px, 70vh); } }
+.video-category .button { color: #112318; background: var(--lime); }

@@ -1,10 +1,11 @@
+import { AdditionalProduct } from "@/components/additional-product";
 import { SiteImage } from "@/components/site-image";
 import type { Metadata } from "next";
 import { FjdHero } from "@/components/fjd-hero";
 import { FjdPhotoCarousel } from "@/components/fjd-photo-carousel";
 
 export const metadata: Metadata = {
-  title: "FJD AT2 - Sistema de Dirección Automática | Agro Drone",
+  title: "FJD AT2 MAX y AT2 - Sistemas de Autoguiado",
   description:
     "FJD AT2, sistema de autoguiado de FJDynamics con precisión de 2.5 cm combinando GNSS y RTK. Compatible con amplia gama de maquinaria e implementos agrícolas.",
 };
@@ -102,6 +103,8 @@ export default function FjdAt2Page() {
       <main id="contenido" className="original-fjd bg-slate-950 text-white">
         {/* Hero with background video */}
         <FjdHero />
+        <section className="container"><AdditionalProduct id="fjd-at2-max" /></section>
+        <section className="container section-heading"><div><p className="eyebrow">OTRA OPCIÓN DE AUTOGUIADO</p><h2>Conoce también el FJD AT2.</h2></div><p>Las funciones que se describen a continuación corresponden al modelo AT2.</p></section>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-20">
           {/* Especificaciones */}

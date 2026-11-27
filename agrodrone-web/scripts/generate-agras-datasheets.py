@@ -126,7 +126,7 @@ def footer(c,p):
     c.setFillColor(GREEN);c.setFont('AgroSans-Bold',8)
     c.drawString(M,116,'HABLEMOS DE TU PROYECTO  /  WHATSAPP')
     c.setFillColor(white);c.setFont('AgroSans',7)
-    c.drawRightString(W-M,116,f'AGRAS {p["code"]}  ·  {c.getPageNumber()} / 4')
+    c.drawRightString(W-M,116,f'{p.get("documentLabel", "AGRAS " + p["code"])}  ·  {c.getPageNumber()} / 4')
     for i,contact in enumerate(CONTACTS):
         y=96-i*17;whatsapp(c,M,y-2)
         c.setFont('AgroSans-Bold',9.3);c.setFillColor(white);c.drawString(M+20,y,contact['name'])
@@ -236,15 +236,16 @@ def configuration(c,p,d):
     c.showPage()
 
 
-for product in PRODUCTS:
-    detail=DETAILS['models'][product['id']]
-    output=OUTPUT/f'dji-agras-{product["id"]}.pdf'
-    c=canvas.Canvas(str(output),pagesize=(W,H),pageCompression=1)
-    c.setTitle(f'DJI Agras {product["code"]} - Ficha técnica Agrodrone')
-    c.setAuthor('Agrodrone México');c.setSubject('Galería oficial, sistemas, especificaciones y contactos de asesoría')
-    c.setCreator('Agrodrone - Generador de fichas técnicas');c.setViewerPreference('DisplayDocTitle','true')
-    c._doc.Catalog.Lang=PDFString('es-MX')
-    cover(c,product,detail);applications(c,product,detail);specifications(c,product,detail);configuration(c,product,detail)
-    c.save()
-    public=ROOT/'public/fichas'/output.name;shutil.copyfile(output,public)
-    print(f'{product["code"]}: 4 páginas -> {output}')
+if __name__ == "__main__":
+    for product in PRODUCTS:
+        detail=DETAILS['models'][product['id']]
+        output=OUTPUT/f'dji-agras-{product["id"]}.pdf'
+        c=canvas.Canvas(str(output),pagesize=(W,H),pageCompression=1)
+        c.setTitle(f'DJI Agras {product["code"]} - Ficha técnica Agrodrone')
+        c.setAuthor('Agrodrone México');c.setSubject('Galería oficial, sistemas, especificaciones y contactos de asesoría')
+        c.setCreator('Agrodrone - Generador de fichas técnicas');c.setViewerPreference('DisplayDocTitle','true')
+        c._doc.Catalog.Lang=PDFString('es-MX')
+        cover(c,product,detail);applications(c,product,detail);specifications(c,product,detail);configuration(c,product,detail)
+        c.save()
+        public=ROOT/'public/fichas'/output.name;shutil.copyfile(output,public)
+        print(f'{product["code"]}: 4 páginas -> {output}')

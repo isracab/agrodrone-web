@@ -1,5 +1,6 @@
+import { VideoCategoryHero } from "@/components/video-category-hero";
+import videos from "@/data/category-videos.json";
 import { publicPath } from "@/lib/site-path";
-import { SiteImage } from "@/components/site-image";
 import type { Metadata } from "next";
 import { agrasProducts, formatKitPrice } from "@/lib/agras-products";
 import { QuoteLink } from "@/components/quote-link";
@@ -14,28 +15,7 @@ export const metadata: Metadata = {
 export default function Agriculture() {
   return (
     <main id="contenido">
-      <section className="category-hero photo-category">
-        <SiteImage
-          src="/images/agras-t100-02.jpg"
-          alt="Dron agrícola DJI Agras T100"
-          fetchPriority="high"
-        />
-        <div className="container">
-          <p className="eyebrow light">DJI AGRICULTURE</p>
-          <h1>
-            El futuro del campo.
-            <br />
-            En tus manos.
-          </h1>
-          <p>
-            Conoce la familia Agras y encuentra una configuración para las
-            necesidades de tu operación.
-          </p>
-          <a className="button" href="#modelos">
-            Ver modelos
-          </a>
-        </div>
-      </section>
+      <VideoCategoryHero brand="dji-agriculture" variant="agriculture" video={videos.agriculture.video} poster="/images/agras-t100-02.jpg" title="El futuro del campo. En tus manos." description="Conoce la familia Agras y encuentra una configuración para las necesidades de tu operación." href="#modelos" cta="Ver modelos" />
       <nav className="product-nav" aria-label="Modelos DJI Agras">
         <div className="container">
           {agrasProducts.map((p) => (

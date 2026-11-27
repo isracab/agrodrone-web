@@ -109,3 +109,11 @@ Los PDF se generan con `scripts/generate-agras-datasheets.py` (Python con Report
 El menú móvil y de tableta usa un botón circular animado, incluye Contacto, cierra con Escape y respeta movimiento reducido. En Contacto, Atención directa precede al formulario. Las tres diapositivas Home llevan su pequeño logotipo de marca.
 
 Validación: compilación estática y TypeScript, galerías de los cuatro modelos, descarga real de PDF, navegación con teclado, vista móvil de 390px y tableta de 850px sin desbordamiento, y 36 enlaces de cotización/promociones dirigidos a Tello Abarca. Las cuatro fichas PDF se renderizaron y revisaron visualmente.
+
+## Videos y fichas Mavic / AT2 MAX
+
+Los banners de Agriculture, Enterprise y FJDynamics enlazan los MP4 del fabricante registrados en `data/category-videos.json` (T100, Matrice 5T y el video AT2 MAX proporcionado). Mantienen imagen de respaldo, reproducción silenciada, control de pausa y respeto a movimiento reducido. Los videos se sirven desde el origen oficial y no se incluyen en el repositorio.
+
+`data/additional-products.json` centraliza las fichas de Mavic 3E, Mavic 3T y AT2 MAX. `scripts/generate-additional-datasheets.py` genera sus PDF de cuatro páginas usando el diseño y contactos compartidos con Agras; importa el generador Agras sin regenerar sus archivos. Las fuentes exactas de las fotos están en `public/images/enterprise/mavic-3-sources.json` y `public/images/fjd-official/sources.json`.
+
+La página FJDynamics presenta AT2 MAX primero y mantiene el contenido previo de AT2 en una sección identificada por modelo. La URL oficial correcta termina en `fjd-at2-max-auto-steer-system` (sin la letra final adicional del enlace original).
