@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         "/dji-enterprise/",
         "/fjdynamics/",
         "/contacto/",
+        "/promociones/",
         "/aviso-de-privacidad/",
       ].map((path) => ({ url: url + path }))
     : [];

@@ -65,6 +65,7 @@ export function SiteHeader() {
               />
             </Link>
           ))}
+          <Link href="/promociones/" className="button button-small navigation-promotions" onClick={() => setOpen(false)}>Promociones vigentes</Link>
           <Link
             href="/contacto/"
             className="button button-small navigation-contact"

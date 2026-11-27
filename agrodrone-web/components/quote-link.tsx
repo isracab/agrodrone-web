@@ -7,17 +7,19 @@ export function QuoteLink({
   children = "Cotizar este equipo",
   className = "button",
   onClick,
+  message,
 }: {
   product: string;
   children?: ReactNode;
   className?: string;
   onClick?: () => void;
+  message?: string;
 }) {
   return (
     <a
       className={className}
       href={salesWhatsAppUrl(
-        "Hola, me interesa " +
+        message || "Hola, me interesa " +
           product +
           ". ¿Me pueden asesorar y compartir una cotización?",
       )}

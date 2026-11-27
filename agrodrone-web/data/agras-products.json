@@ -134,12 +134,12 @@
     "datasheet": "/fichas/dji-agras-t70p.pdf",
     "images": [
       {
-        "src": "/images/agriculture/t70p-1.jpg",
-        "alt": "DJI Agras T70P — vista del equipo en el campo"
+        "src": "/images/agriculture/t70p-2.jpg",
+        "alt": "DJI Agras T70P centrado durante la pulverización"
       },
       {
-        "src": "/images/agriculture/t70p-2.jpg",
-        "alt": "DJI Agras T70P — detalle y operación del equipo"
+        "src": "/images/agriculture/datasheets/t70p-4.jpg",
+        "alt": "Detalle del sistema de esparcido del DJI Agras T70P"
       },
       {
         "src": "/images/agriculture/t70p-3.jpg",
@@ -290,8 +290,8 @@
         "alt": "DJI Agras T25P — vista del equipo en el campo"
       },
       {
-        "src": "/images/agriculture/t25p-2.jpg",
-        "alt": "DJI Agras T25P — detalle y operación del equipo"
+        "src": "/images/agriculture/datasheets/t25p-3.jpg",
+        "alt": "DJI Agras T25P en vuelo sobre el cultivo"
       },
       {
         "src": "/images/agriculture/t25p-3.jpg",

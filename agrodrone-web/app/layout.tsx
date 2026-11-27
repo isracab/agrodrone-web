@@ -4,6 +4,7 @@ import { publicPath } from "@/lib/site-path";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { PrivacyControls } from "@/components/privacy-controls";
+import { FloatingWhatsApp } from "@/components/floating-whatsapp";
 import { WhatsAppEvents } from "@/components/whatsapp-events";
 import "./globals.css";
 const origin = process.env.NEXT_PUBLIC_SITE_URL;
@@ -45,6 +46,7 @@ export default function RootLayout({
         <SiteFooter />
         <PrivacyControls />
         <WhatsAppEvents />
+        <FloatingWhatsApp />
       </body>
     </html>
   );

@@ -71,6 +71,7 @@ export function SiteFooter() {
           <Link href="/dji-agriculture/">DJI Agriculture</Link>
           <Link href="/dji-enterprise/">DJI Enterprise</Link>
           <Link href="/fjdynamics/">FJDynamics</Link>
+          <Link href="/promociones/">Promociones</Link>
           <QuoteLink
             className="footer-quote-link"
             product="un equipo Agrodrone"

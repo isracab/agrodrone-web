@@ -2,7 +2,6 @@ import { SiteImage } from "@/components/site-image";
 import type { Metadata } from "next";
 import { FjdHero } from "@/components/fjd-hero";
 import { FjdPhotoCarousel } from "@/components/fjd-photo-carousel";
-import { PromoCarousel } from "@/components/promo-carousel";
 
 export const metadata: Metadata = {
   title: "FJD AT2 - Sistema de Dirección Automática | Agro Drone",
@@ -355,8 +354,6 @@ export default function FjdAt2Page() {
             </ul>
           </section>
 
-          {/* Promociones relacionadas */}
-          <PromoCarousel />
         </div>
 
         {/* CTA final */}

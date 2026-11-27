@@ -38,6 +38,12 @@ Enterprise usa anclas en una sola página. Se conserva la ruta `/productos/fjd-a
 
 ## Clarity y privacidad
 
+## Promociones y contacto flotante
+
+`/promociones/` muestra fichas de las ofertas de `data/promociones.ts`, filtradas por las fechas de vigencia en la zona America/Mexico_City. El menú incluye un botón ámbar para acceder; FJDynamics ya no incorpora el carrusel de promociones. Cada oferta abre un mensaje específico a Tello y conserva su origen para los eventos de contacto. El botón flotante global también apunta a Tello y se oculta mientras está visible el panel de consentimiento para evitar superposiciones.
+
+El footer móvil distribuye navegación y contactos en filas completas; los contactos mantienen icono, nombre y teléfono en la misma fila. Las fotografías de T25P y T70P sustituidas utilizan imágenes oficiales ya registradas en `data/agras-datasheets.json`.
+
 Sin ID no se realiza ninguna petición a Clarity. Tras configurar el ID y recompilar, solo se carga después de aceptar analítica. Se usa Consent V2 con publicidad denegada. El formulario está enmascarado, no se mandan identificadores personales y solo se registran eventos de producto. Configura también el enmascaramiento y requisitos de consentimiento en el panel Clarity. Revisa la integración en el proyecto real antes de activarla públicamente.
 
 Antes de publicación pública: completar aviso integral con razón social, domicilio y canal para derechos de datos; confirmar teléfonos del ZIP, precios/disponibilidad y permisos de materiales de fabricante. El sitio no constituye certificación WCAG: incluye navegación por teclado, foco, semántica, movimiento reducido y contraste, con validación manual pendiente de completar.

@@ -2677,7 +2677,7 @@ body {
 .comparison-scroll tr:last-child > * {
   border-bottom: 0;
 }
-@media (min-width: 801px) and (max-width: 1000px) {
+@media (min-width: 801px) and (max-width: 1180px) {
   .menu-toggle {
     display: flex;
   }
@@ -2720,3 +2720,36 @@ body {
 
 .site-header .navigation-contact { background: #d9e9ee; color: #132b30; border: 1px solid #a9c6cf; }
 .site-header .navigation-contact:hover { background: #b9d5df; }
+
+/* Clear mobile footer rows and independent contact columns. */
+.footer-grid > div { min-width: 0; }
+.site-header .navigation-promotions { background: #e8bf86; color: #30200e; border: 1px solid #e8bf86; white-space: nowrap; }
+.site-header .navigation-promotions:hover { background: #f4d5aa; }
+.floating-whatsapp { position: fixed; z-index: 45; right: max(20px, env(safe-area-inset-right)); bottom: max(24px, env(safe-area-inset-bottom)); width: 58px; height: 58px; display: grid; place-items: center; border-radius: 50%; background: #1c7541; border: 1px solid #85cd9e; box-shadow: 0 5px 24px #0005; }
+.floating-whatsapp .whatsapp-icon { width: 30px; height: 30px; }
+body:has(.cookie-banner) .floating-whatsapp { visibility: hidden; }
+.promotions-list { display: grid; gap: 48px; }
+.promotion-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: center; padding-bottom: 48px; border-bottom: 1px solid var(--border); }
+.promotion-art { background: #17251d; border-radius: 20px; overflow: hidden; }
+.promotion-art img { display: block; width: 100%; height: auto; object-fit: contain; }
+.promotion-price { color: var(--lime); font-size: 1.6rem; font-weight: 600; }
+.promotion-terms { font-size: .9rem; }
+@media (max-width: 1180px) and (min-width: 801px) {
+  .site-header nav { gap: 10px; }
+  .site-header .brand-link img { width: 125px; }
+  .site-header .button { font-size: .82rem; padding: 12px; }
+}
+@media (max-width: 800px) {
+  .site-footer .footer-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .site-footer .footer-grid > div:first-child, .site-footer .footer-contacts { grid-column: auto; }
+  .site-footer .footer-grid > div:nth-child(2) { display: flex; flex-wrap: wrap; gap: 12px 22px; }
+  .site-footer .footer-grid > div:nth-child(2) h2 { flex-basis: 100%; margin-bottom: 4px; }
+  .site-footer .footer-grid > div:nth-child(2) > a { white-space: nowrap; margin: 0; font-size: .95rem; }
+  .site-footer .footer-contacts h2 { font-size: 1.35rem; }
+  .site-footer .footer-contacts a { display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; gap: 8px; font-size: .875rem; }
+  .site-footer .footer-contacts strong, .site-footer .footer-contacts .contact-number { font-size: inherit; }
+  .promotion-card { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
+@media (max-width: 360px) { .site-footer .footer-contacts a { font-size: .8rem; gap: 5px; } }
+/* Portrait field photographs keep the aircraft above the crop's center. */
+#t25p .gallery-slide img { object-position: center top; }
