@@ -243,6 +243,8 @@ p {
   padding-bottom: 100px;
 }
 .hero-copy .hero-heading {
+  font-size: clamp(2.8rem, 6.5vw, 6.4rem);
+  font-weight: 600;
   margin-bottom: 24px;
   max-width: 760px;
 }
