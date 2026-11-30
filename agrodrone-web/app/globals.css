@@ -2265,7 +2265,7 @@ body {
 body:has(.cookie-banner) .floating-whatsapp { visibility: hidden; }
 .promotions-list { display: grid; gap: 48px; }
 .promotion-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: center; padding-bottom: 48px; border-bottom: 1px solid var(--border); }
-.promotion-art { background: #17251d; border-radius: 20px; overflow: hidden; }
+.promotion-art { display: block; background: #17251d; border-radius: 20px; overflow: hidden; }
 .promotion-art img { display: block; width: 100%; height: auto; object-fit: contain; }
 .promotion-price { color: var(--lime); font-size: 1.6rem; font-weight: 600; }
 .promotion-terms { font-size: .9rem; }
@@ -2366,3 +2366,7 @@ body:has(.cookie-banner) .floating-whatsapp { visibility: hidden; }
  .site-footer .footer-contacts a { grid-template-columns: 22px minmax(0,1fr); }
  .footer-contacts .contact-number { grid-column: 2; }
 }
+
+.promotion-poster { margin: 0; min-width: 0; }
+.promotion-poster figcaption { margin-top: 10px; color: #bdcabc; font-size: .875rem; }
+.promotion-poster .promotion-art:focus-visible { outline: 3px solid var(--lime); outline-offset: 5px; }
