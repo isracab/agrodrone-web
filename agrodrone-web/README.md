@@ -117,3 +117,7 @@ Los banners de Agriculture, Enterprise y FJDynamics enlazan los MP4 del fabrican
 `data/additional-products.json` centraliza las fichas de Mavic 3E, Mavic 3T y AT2 MAX. `scripts/generate-additional-datasheets.py` genera sus PDF de cuatro páginas usando el diseño y contactos compartidos con Agras; importa el generador Agras sin regenerar sus archivos. Las fuentes exactas de las fotos están en `public/images/enterprise/mavic-3-sources.json` y `public/images/fjd-official/sources.json`.
 
 La página FJDynamics presenta AT2 MAX primero y mantiene el contenido previo de AT2 en una sección identificada por modelo. La URL oficial correcta termina en `fjd-at2-max-auto-steer-system` (sin la letra final adicional del enlace original).
+
+## Dominio propio
+
+Producción: https://agrodrone.com.mx/. Dominio registrado y DNS administrado en Cloudflare; alojamiento y despliegues en GitHub Pages. La compilación usa `NEXT_PUBLIC_BASE_PATH` vacío y `NEXT_PUBLIC_SITE_URL=https://agrodrone.com.mx`. El dominio se asocia en la configuración Pages del repositorio; GitHub Actions no necesita archivo CNAME. `www` se configura como alias y redirige al dominio principal.
