@@ -49,7 +49,7 @@ export function ContactForm() {
           "Matrice 5T",
           "FJD AT2",
           "FJD AT2 MAX",
-          "Mavic 3 Enterprise",
+          "Mavic 3T",
         ].map((p) => (
           <option key={p}>{p}</option>
         ))}

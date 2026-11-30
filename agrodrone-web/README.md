@@ -86,7 +86,7 @@ El selector de equipos tenía el icono de fondo repetido por un reinicio de prop
 
 ## Carrusel Home y originales Enterprise
 
-Home tiene tres anuncios manuales con controles laterales, teclado y gesto horizontal: Agras T55, Mavic 3 Enterprise (cartografía/levantamientos con 3E, inspección térmica con 3T) y autoguiado AT2 MAX. Sin rotación automática. Fuente Mavic: https://enterprise.dji.com/es/mavic-3-enterprise. El recorte AT2 MAX conserva el producto de la imagen de actualización suministrada en el ZIP.
+Home tiene tres anuncios manuales con controles laterales, teclado y gesto horizontal: Agras T55, Mavic 3T (inspección térmica y visual) y autoguiado AT2 MAX. Sin rotación automática. Fuente Mavic: https://enterprise.dji.com/es/mavic-3-enterprise. El recorte AT2 MAX conserva el producto de la imagen de actualización suministrada en el ZIP.
 
 Las 25 fotos visibles de Enterprise ahora son JPEG oficiales a su resolución nativa, entre 1904 y 5120 px de ancho. No se usaron miniaturas de 374 px ni ampliación artificial. Se sustituyeron detalles de baja resolución por vistas oficiales mayores. Procedencia en `public/images/enterprise/sources-hq.json`; los originales no se recomprimieron. Se comprobó en navegador una imagen de 5120px representada en un recuadro de 550px y el límite de 25MiB por archivo de Cloudflare Pages.
 
@@ -96,7 +96,7 @@ Footer compacto: tres logotipos de marcas, sin Agrodrone ni leyendas de distribu
 
 ## Catálogo Agras, precios y contacto
 
-`data/agras-products.json` centraliza precios públicos, kits, especificaciones, textos, galerías y enlaces de las fichas Agras. Precios de kit confirmados con los boletines entregados: T100 $556,000; T70P $438,000; T55 $289,000; T25P $283,000 MXN. Los boletines originales contienen información comercial interna y no se incluyen entre los archivos públicos.
+`data/agras-products.json` centraliza precios públicos, kits, especificaciones, textos, galerías y enlaces de las fichas Agras. Precios de kit confirmados con los boletines entregados: T100 $556,000; T70P $438,000; T55 $289,000; T25P $199,000 MXN (actualizado por indicación comercial el 30 de noviembre de 2026). Los boletines originales contienen información comercial interna y no se incluyen entre los archivos públicos.
 
 La galería web de cada modelo tiene cuatro imágenes. La ficha PDF ampliada tiene cuatro páginas y comienza con una cuadrícula de cinco fotografías oficiales del modelo. Incluye sistemas de aplicación, especificaciones de aeronave y aplicación, energía, kit público y fuentes DJI enlazadas. Su pie en cada página contiene los tres contactos de WhatsApp y los mismos tres logotipos del footer web.
 
@@ -114,7 +114,7 @@ Validación: compilación estática y TypeScript, galerías de los cuatro modelo
 
 Los banners de Agriculture, Enterprise y FJDynamics enlazan los MP4 del fabricante registrados en `data/category-videos.json` (T100, Matrice 5T y el video AT2 MAX proporcionado). Mantienen imagen de respaldo, reproducción silenciada, control de pausa y respeto a movimiento reducido. Los videos se sirven desde el origen oficial y no se incluyen en el repositorio.
 
-`data/additional-products.json` centraliza las fichas de Mavic 3E, Mavic 3T y AT2 MAX. `scripts/generate-additional-datasheets.py` genera sus PDF de cuatro páginas usando el diseño y contactos compartidos con Agras; importa el generador Agras sin regenerar sus archivos. Las fuentes exactas de las fotos están en `public/images/enterprise/mavic-3-sources.json` y `public/images/fjd-official/sources.json`.
+`data/additional-products.json` centraliza las fichas de Mavic 3T y AT2 MAX. `scripts/generate-additional-datasheets.py` genera sus PDF de cuatro páginas usando el diseño y contactos compartidos con Agras; importa el generador Agras sin regenerar sus archivos. Las fuentes exactas de las fotos están en `public/images/enterprise/mavic-3-sources.json` y `public/images/fjd-official/sources.json`.
 
 La página FJDynamics presenta AT2 MAX primero y mantiene el contenido previo de AT2 en una sección identificada por modelo. La URL oficial correcta termina en `fjd-at2-max-auto-steer-system` (sin la letra final adicional del enlace original).
 

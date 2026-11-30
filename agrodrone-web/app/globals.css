@@ -2366,3 +2366,7 @@ body:has(.cookie-banner) .floating-whatsapp { visibility: hidden; }
  .site-footer .footer-contacts a { grid-template-columns: 22px minmax(0,1fr); }
  .footer-contacts .contact-number { grid-column: 2; }
 }
+
+.agras-product-brand { display: flex; align-items: center; gap: 20px; margin-bottom: 18px; }
+.agras-product-brand img { width: 90px; height: 49px; object-fit: contain; }
+.agras-product-brand .eyebrow { margin: 0; }

@@ -88,6 +88,7 @@ def website_logo(name):
     return ImageReader(rgba.crop((int(x),int(y),int(x+w),int(y+h))))
 
 
+AGRODRONE_LOGO = ImageReader(Image.open(ROOT/'public/images/agrodrone-logo.png').convert('RGBA').crop((641,1300,3525,2867)))
 LOGOS = [website_logo(n) for n in ['dji-agriculture','dji-enterprise','fjdynamics']]
 WA_PATH = ET.parse(ROOT/'public/images/icons/whatsapp.svg').getroot().find('{http://www.w3.org/2000/svg}path').attrib['d']
 
@@ -142,14 +143,15 @@ def start(c,p,title,cover=False):
     c.setFillColor(white);c.rect(0,0,W,H,fill=1,stroke=0)
     if cover:
         c.setFillColor(DARK);c.rect(0,H-122,W,122,fill=1,stroke=0)
-        c.setFillColor(GREEN);c.setFont('AgroSans-Bold',9);c.drawString(M,H-29,'AGRODRONE MÉXICO')
-        c.setFillColor(white);c.setFont('AgroSans-Bold',32);c.drawString(M,H-70,f'AGRAS {p["code"]}')
-        c.setFont('AgroSans',10);c.drawString(M,H-95,'FICHA TÉCNICA Y GUÍA DEL EQUIPO')
-        logo=LOGOS[0];iw,ih=logo.getSize();c.drawImage(logo,W-M-160,H-55,width=160,height=160*ih/iw,mask='auto')
+        c.drawImage(AGRODRONE_LOGO,M,H-82,width=90,height=90*1567/2884,mask='auto')
+        c.setFillColor(white);c.setFont('AgroSans-Bold',32);c.drawString(M+110,H-55,f'AGRAS {p["code"]}')
+        c.setFont('AgroSans',10);c.drawString(M+110,H-82,'FICHA TÉCNICA Y GUÍA DEL EQUIPO')
+        logo=LOGOS[0];iw,ih=logo.getSize();c.drawImage(logo,W-M-140,H-108,width=140,height=140*ih/iw,mask='auto')
         y=H-145
     else:
         c.setFillColor(DARK);c.rect(0,H-77,W,77,fill=1,stroke=0)
-        c.setFillColor(GREEN);c.setFont('AgroSans-Bold',8);c.drawString(M,H-23,f'AGRODRONE MÉXICO  /  AGRAS {p["code"]}')
+        c.setFillColor(GREEN);c.setFont('AgroSans-Bold',8);c.drawString(M,H-23,f'AGRAS {p["code"]}  /  FICHA TÉCNICA')
+        c.drawImage(AGRODRONE_LOGO,W-M-62,H-55,width=62,height=62*1567/2884,mask='auto')
         c.setFillColor(white);c.setFont('AgroSans-Bold',22);c.drawString(M,H-54,title)
         y=H-103
     footer(c,p)
@@ -237,7 +239,13 @@ def configuration(c,p,d):
 
 
 if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--model', choices=[p['id'] for p in PRODUCTS])
+    args = parser.parse_args()
     for product in PRODUCTS:
+        if args.model and product['id'] != args.model:
+            continue
         detail=DETAILS['models'][product['id']]
         output=OUTPUT/f'dji-agras-{product["id"]}.pdf'
         c=canvas.Canvas(str(output),pagesize=(W,H),pageCompression=1)

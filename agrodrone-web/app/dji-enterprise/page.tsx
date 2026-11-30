@@ -19,7 +19,7 @@ export default function Enterprise() {
 
       <nav id="equipos-enterprise" className="product-nav" aria-label="Equipos DJI Enterprise">
         <div className="container">
-          <a href="#mavic-3">Mavic 3 Enterprise</a>
+          <a href="#mavic-3">Mavic 3T</a>
           {enterprise.map((p) => (
             <a href={"#" + p.id} key={p.id}>
               {p.upcoming ? "Próximamente: " : ""}

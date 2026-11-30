@@ -1,4 +1,4 @@
-"""Generate four-page Mavic 3E, Mavic 3T and AT2 MAX dossiers from official sources."""
+"""Generate four-page Mavic 3T and AT2 MAX dossiers from official sources."""
 import json,shutil
 from pathlib import Path
 from xml.sax.saxutils import escape

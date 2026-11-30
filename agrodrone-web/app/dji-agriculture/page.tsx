@@ -1,3 +1,4 @@
+import { SiteImage } from "@/components/site-image";
 import { canonical } from "@/lib/metadata";
 import { VideoCategoryHero } from "@/components/video-category-hero";
 import videos from "@/data/category-videos.json";
@@ -83,7 +84,7 @@ export default function Agriculture() {
                 </div>
               </div>
               <div className="agras-main-copy">
-                <p className="eyebrow">DJI AGRICULTURE</p>
+                <div className="agras-product-brand"><SiteImage src="/images/agrodrone-mark.svg" alt="Agrodrone" width="100" height="54" loading="lazy" /><p className="eyebrow">DJI AGRICULTURE</p></div>
                 <h2>Agras {p.code}</h2>
                 <h3>{p.tagline}</h3>
                 <p>{p.paragraphs[0]}</p>

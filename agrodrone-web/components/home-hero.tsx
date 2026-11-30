@@ -21,16 +21,16 @@ const slides = [
   {
     id: "mavic",
     brand: "dji-enterprise",
-    eyebrow: "DJI ENTERPRISE · SERIE MAVIC 3",
-    title: "Observa. Mide.",
+    eyebrow: "DJI ENTERPRISE · MAVIC 3T",
+    title: "Observa. Detecta.",
     emphasis: "Decide mejor.",
     description:
-      "Mavic 3E para cartografía y levantamientos; Mavic 3T para inspección térmica. Una línea compacta para capturar los datos que tu operación necesita.",
+      "Mavic 3T para inspección térmica y visual. Identifica diferencias de temperatura y documenta los detalles que tu operación necesita.",
     image: "/images/enterprise/mavic-3-enterprise-hero.jpg",
     alt: "Drones DJI Mavic 3 Enterprise y sus cámaras",
     href: "/dji-enterprise/#mavic-3",
-    cta: "Conocer la línea Mavic",
-    caption: "MAVIC 3 ENTERPRISE · CARTOGRAFÍA E INSPECCIÓN",
+    cta: "Conocer el Mavic 3T",
+    caption: "MAVIC 3T · INSPECCIÓN TÉRMICA Y VISUAL",
   },
   {
     id: "at2-max",
