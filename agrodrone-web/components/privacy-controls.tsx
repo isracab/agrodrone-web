@@ -11,13 +11,14 @@ declare global {
 export function PrivacyControls() {
   const [show, setShow] = useState(false);
   const id = process.env.NEXT_PUBLIC_CLARITY_ID;
+  const [revision, setRevision] = useState(0);
   useEffect(() => {
     let choice: string | null = null;
     try {
       choice = localStorage.getItem(key);
     } catch {}
-    setShow(!choice);
-    if (choice === "accepted" && id && /^[a-z0-9]+$/i.test(id)) {
+    setShow(!!id && !choice);
+    if (choice === "accepted" && id && /^[a-z0-9]+$/i.test(id) && !document.getElementById("clarity-script")) {
       const c: NonNullable<Window["clarity"]> = (...args) => {
         (c.q ??= []).push(args);
       };
@@ -29,7 +30,7 @@ export function PrivacyControls() {
       script.src = "https://www.clarity.ms/tag/" + id;
       document.head.appendChild(script);
     }
-  }, [id]);
+  }, [id, revision]);
   function choose(choice: Choice) {
     if (choice === "rejected")
       window.clarity?.("consentv2", {
@@ -40,8 +41,10 @@ export function PrivacyControls() {
       localStorage.setItem(key, choice);
     } catch {}
     setShow(false);
-    window.location.reload();
+    if (choice === "rejected" && window.clarity) window.location.reload();
+    else setRevision(n => n + 1);
   }
+  if (!id) return null;
   return (
     <>
       <button className="privacy-trigger" onClick={() => setShow(true)}>

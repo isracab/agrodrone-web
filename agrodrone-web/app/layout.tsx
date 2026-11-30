@@ -3,7 +3,6 @@ import type { CSSProperties } from "react";
 import { publicPath } from "@/lib/site-path";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { PrivacyControls } from "@/components/privacy-controls";
 import { FloatingWhatsApp } from "@/components/floating-whatsapp";
 import { WhatsAppEvents } from "@/components/whatsapp-events";
 import "./globals.css";
@@ -23,11 +22,12 @@ export const metadata: Metadata = {
     ...(origin
       ? {
           images: [
-            { url: new URL(publicPath("/images/agrodrone-og.jpg"), origin).href, alt: "Agrodrone México" },
+            { url: new URL(publicPath("/images/agrodrone-og.jpg"), origin).href, alt: "Agrodrone México", width: 1200, height: 630 },
           ],
         }
       : {}),
   },
+  twitter: { card: "summary_large_image", images: origin ? [new URL(publicPath("/images/agrodrone-og.jpg"), origin).href] : [] },
   icons: { icon: publicPath("/images/agrodrone-favicon.jpg") },
   robots: { index: !!origin, follow: true },
 };
@@ -44,7 +44,6 @@ export default function RootLayout({
         <SiteHeader />
         {children}
         <SiteFooter />
-        <PrivacyControls />
         <WhatsAppEvents />
         <FloatingWhatsApp />
       </body>

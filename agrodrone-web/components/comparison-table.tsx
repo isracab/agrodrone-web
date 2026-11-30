@@ -1,29 +1,6 @@
 import { agrasProducts, formatKitPrice } from "@/lib/agras-products";
-const specs = [
-  ["Pulverización", "100 L", "70 L", "50 L", "20 L"],
-  [
-    "Esparcido (volumen / carga)",
-    "150 L / 100 kg",
-    "100 L / 70 kg",
-    "80 L / 55 kg",
-    "30 L / 25 kg",
-  ],
-  [
-    "Elevación (sistema adicional)",
-    "Hasta 100 kg",
-    "Hasta 65 kg",
-    "Hasta 40 kg",
-    "No aplica",
-  ],
-  ["Caudal estándar máximo", "30 L/min", "30 L/min", "40 L/min", "16 L/min"],
-  [
-    "Percepción del entorno",
-    "LiDAR, visión y radar",
-    "Visión triple y radar",
-    "Visión cuádruple y radar",
-    "Visión triple y radar",
-  ],
-];
+const labels = ["Pulverización", "Esparcido", "Elevación", "Caudal estándar"];
+const specs = labels.map(label => [label, ...agrasProducts.map(p => p.specs.find(s => s[0] === label)?.[1] || "No aplica")]);
 export function ComparisonTable() {
   return (
     <section className="agras-comparison">

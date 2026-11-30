@@ -2,6 +2,7 @@
 import { publicPath } from "@/lib/site-path";
 import { useState } from "react";
 import { salesWhatsAppUrl } from "@/lib/sales";
+import { trackWhatsAppContact } from "@/lib/whatsapp-tracking";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
 export function ContactForm() {
   const [url, setUrl] = useState("");
@@ -14,9 +15,10 @@ export function ContactForm() {
         e.preventDefault();
         const d = new FormData(e.currentTarget);
         const destination = salesWhatsAppUrl(
-          `Hola, soy ${d.get("nombre")}. Me interesa ${d.get("equipo")}. Mi ubicación es ${d.get("ubicacion")}. Mi consulta: ${d.get("mensaje")}`,
+          `Hola${d.get("nombre") ? ", soy " + d.get("nombre") : ""}. Me interesa ${d.get("equipo")}.${d.get("ubicacion") ? " Mi ubicación es " + d.get("ubicacion") + "." : ""} Mi consulta: ${d.get("mensaje")}`,
         );
         setUrl(destination);
+        trackWhatsAppContact("tello", "formulario-contacto");
         window.open(destination, "_blank", "noopener,noreferrer");
       }}
     >
@@ -25,12 +27,11 @@ export function ContactForm() {
         Este formulario prepara un mensaje. Tú lo envías desde WhatsApp; no se
         guarda en este sitio.
       </p>
-      <label htmlFor="nombre">Nombre</label>
+      <label htmlFor="nombre">Nombre (opcional)</label>
       <input
         id="nombre"
         name="nombre"
         autoComplete="name"
-        required
         maxLength={100}
       />
       <label htmlFor="equipo">Equipo de interés</label>
@@ -53,12 +54,11 @@ export function ContactForm() {
           <option key={p}>{p}</option>
         ))}
       </select>
-      <label htmlFor="ubicacion">Estado / municipio</label>
+      <label htmlFor="ubicacion">Estado / municipio (opcional)</label>
       <input
         id="ubicacion"
         name="ubicacion"
         autoComplete="address-level2"
-        required
         maxLength={150}
       />
       <label htmlFor="mensaje">¿Qué necesitas resolver?</label>
@@ -77,7 +77,7 @@ export function ContactForm() {
         </a>
       </p>
       <button className="button" type="submit">
-        <WhatsAppIcon /> Preparar mensaje
+        <WhatsAppIcon /> Continuar en WhatsApp
       </button>
       <div aria-live="polite">
         {url && (
@@ -89,6 +89,7 @@ export function ContactForm() {
             <a
               className="button"
               href={url}
+              data-whatsapp-origen="formulario-contacto"
               target="_blank"
               rel="noopener noreferrer"
             >

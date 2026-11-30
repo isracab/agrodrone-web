@@ -30,6 +30,7 @@ jobs:
         env:
           NEXT_PUBLIC_BASE_PATH: ""
           NEXT_PUBLIC_SITE_URL: https://agrodrone.com.mx
+      - run: python3 scripts/verify-export.py
       - run: pnpm typecheck
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'

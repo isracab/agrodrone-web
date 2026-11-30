@@ -1,9 +1,10 @@
+import { canonical } from "@/lib/metadata";
 import type { Metadata } from "next";
 import { BranchLocations } from "@/components/branch-locations";
 import { ContactForm } from "@/components/contact-form";
 import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import { contacts } from "@/lib/catalog";
-export const metadata: Metadata = { title: "Contacto y cotizaciones" };
+export const metadata: Metadata = { ...canonical("/contacto/"), title: "Contacto y cotizaciones" };
 export default function Contacto() {
   return (
     <main id="contenido">
@@ -21,7 +22,6 @@ export default function Contacto() {
           </p>
         </div>
       </section>
-      <BranchLocations />
       <section className="section container contact-grid">
         <aside>
           <p className="eyebrow">ATENCIÓN DIRECTA</p>
@@ -47,6 +47,7 @@ export default function Contacto() {
         </aside>
         <ContactForm />
       </section>
+      <BranchLocations />
     </main>
   );
 }

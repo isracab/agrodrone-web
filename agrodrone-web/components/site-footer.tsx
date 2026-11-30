@@ -1,6 +1,6 @@
 import { SiteImage } from "@/components/site-image";
 import Link from "next/link";
-import { QuoteLink } from "@/components/quote-link";
+import { PrivacyControls } from "@/components/privacy-controls";
 import { contacts } from "@/lib/catalog";
 const brands = [
   {
@@ -67,17 +67,9 @@ export function SiteFooter() {
           </div>
         </div>
         <div>
-          <h2>Explora</h2>
-          <Link href="/dji-agriculture/">DJI Agriculture</Link>
-          <Link href="/dji-enterprise/">DJI Enterprise</Link>
-          <Link href="/fjdynamics/">FJDynamics</Link>
-          <Link href="/promociones/">Promociones</Link>
-          <QuoteLink
-            className="footer-quote-link"
-            product="un equipo Agrodrone"
-          >
-            Cotiza tu equipo
-          </QuoteLink>
+          <h2>Información</h2>
+          <Link href="/contacto/">Contacto y sucursales</Link>
+          <Link href="/promociones/">Promociones vigentes</Link>
         </div>
         <div className="footer-contacts">
           <h2>Hablemos de tu proyecto</h2>
@@ -105,6 +97,7 @@ export function SiteFooter() {
         <span>© {new Date().getFullYear()} Agrodrone México</span>
         <span>Precios y disponibilidad sujetos a confirmación.</span>
         <Link href="/aviso-de-privacidad/">Privacidad</Link>
+        <PrivacyControls />
       </div>
     </footer>
   );

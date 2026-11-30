@@ -1,5 +1,6 @@
 "use client";
 import { useEffect } from "react";
+import { trackWhatsAppContact } from "@/lib/whatsapp-tracking";
 
 export function WhatsAppEvents() {
   useEffect(() => {
@@ -15,14 +16,11 @@ export function WhatsAppEvents() {
       const a = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[href^="https://wa.me/"]') : null;
       if (!a) return;
       annotate(a);
-      const fbq = (window as typeof window & { fbq?: (...args: unknown[]) => void }).fbq;
-      if (typeof fbq === "function") { try { fbq("track", "Contact", { asesor: a.dataset.asesor, origen: a.dataset.origen }); } catch { /* Analytics must never interrupt navigation. */ } }
+      trackWhatsAppContact(a.dataset.asesor || "general", a.dataset.origen || "general");
     }
     refresh();
-    const observer = new MutationObserver(refresh);
-    observer.observe(document.body, { childList: true, subtree: true });
     document.addEventListener("click", click, true);
-    return () => { observer.disconnect(); document.removeEventListener("click", click, true); };
+    return () => { document.removeEventListener("click", click, true); };
   }, []);
   return null;
 }

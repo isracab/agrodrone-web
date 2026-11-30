@@ -1,4 +1,5 @@
-import { AdditionalProduct } from "@/components/additional-product";
+import { canonical } from "@/lib/metadata";
+import { MavicFamily } from "@/components/mavic-family";
 import { VideoCategoryHero } from "@/components/video-category-hero";
 import videos from "@/data/category-videos.json";
 import type { Metadata } from "next";
@@ -6,7 +7,7 @@ import { enterpriseGalleryDescriptions } from "@/lib/enterprise-galleries";
 import { enterprise } from "@/lib/catalog";
 import { ProductGallery } from "@/components/product-gallery";
 import { QuoteLink } from "@/components/quote-link";
-export const metadata: Metadata = {
+export const metadata: Metadata = { ...canonical("/dji-enterprise/"),
   title: "DJI Enterprise",
   description:
     "Explora Matrice 4, Dock 3, Zenmuse L3 y Matrice 400. Próximamente en Agrodrone: Matrice 5T.",
@@ -27,7 +28,7 @@ export default function Enterprise() {
           ))}
         </div>
       </nav>
-      <section id="mavic-3" className="container"><div className="section-heading mavic-heading"><div><p className="eyebrow">DOS HERRAMIENTAS PARA TU MISIÓN</p><h2>Línea Mavic 3 Enterprise</h2></div><p>Compara Mavic 3E y Mavic 3T: fotos, capacidades y fichas técnicas descargables.</p></div><AdditionalProduct id="dji-mavic-3e" /><AdditionalProduct id="dji-mavic-3t" /></section>
+      <MavicFamily />
       <div className="container">
         {enterprise.map((p) => (
           <section
@@ -73,18 +74,7 @@ export default function Enterprise() {
           </section>
         ))}
       </div>
-      <section className="cta-block">
-        <div className="container">
-          <p className="eyebrow light">HABLEMOS DE TU PROYECTO</p>
-          <h2>¿Qué necesitas resolver?</h2>
-          <p>
-            Encuentra una configuración para tu misión con ayuda de un asesor.
-          </p>
-          <QuoteLink product="una solución DJI Enterprise">
-            Recibir asesoría
-          </QuoteLink>
-        </div>
-      </section>
+
     </main>
   );
 }

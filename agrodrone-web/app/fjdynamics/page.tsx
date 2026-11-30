@@ -1,10 +1,11 @@
+import { canonical } from "@/lib/metadata";
 import { AdditionalProduct } from "@/components/additional-product";
 import { SiteImage } from "@/components/site-image";
 import type { Metadata } from "next";
 import { FjdHero } from "@/components/fjd-hero";
-import { FjdPhotoCarousel } from "@/components/fjd-photo-carousel";
 
-export const metadata: Metadata = {
+
+export const metadata: Metadata = { ...canonical("/fjdynamics/"),
   title: "FJD AT2 MAX y AT2 - Sistemas de Autoguiado",
   description:
     "FJD AT2, sistema de autoguiado de FJDynamics con precisión de 2.5 cm combinando GNSS y RTK. Compatible con amplia gama de maquinaria e implementos agrícolas.",
@@ -104,15 +105,13 @@ export default function FjdAt2Page() {
         {/* Hero with background video */}
         <FjdHero />
         <section className="container"><AdditionalProduct id="fjd-at2-max" /></section>
-        <section className="container section-heading"><div><p className="eyebrow">OTRA OPCIÓN DE AUTOGUIADO</p><h2>Conoce también el FJD AT2.</h2></div><p>Las funciones que se describen a continuación corresponden al modelo AT2.</p></section>
+        <section className="container section"><h2>AT2 MAX y AT2: elige tu configuración</h2><p>AT2 MAX incorpora una terminal de 12.1 pulgadas, pantalla dividida y visualización ISOBUS de hasta 24 secciones. El AT2 es otra opción de autoguiado; sus prestaciones se detallan por separado.</p><details className="product-details"><summary>Consultar las funciones del modelo FJD AT2</summary>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-20">
           {/* Especificaciones */}
           <section id="especificaciones" className="scroll-mt-28">
             {/* Photo carousel */}
-            <div className="mb-12">
-              <FjdPhotoCarousel />
-            </div>
+
 
             <h2 className="text-2xl sm:text-3xl font-black mb-8 flex items-center">
               <span className="w-2 h-7 bg-emerald-500 rounded-full mr-3" />
@@ -359,29 +358,7 @@ export default function FjdAt2Page() {
 
         </div>
 
-        {/* CTA final */}
-        <section className="px-4 sm:px-6 lg:px-8 pb-20">
-          <div className="max-w-7xl mx-auto relative overflow-hidden rounded-3xl bg-gradient-to-r from-emerald-600 to-emerald-800 p-10 sm:p-16 text-center">
-            <div className="absolute -right-10 -bottom-10 w-56 h-56 bg-emerald-400/20 rounded-full blur-3xl" />
-            <div className="relative z-10">
-              <h2 className="text-3xl sm:text-4xl font-black text-white text-balance">
-                Lleve su maquinaria al siguiente nivel de precisión
-              </h2>
-              <p className="mt-4 text-emerald-50 max-w-2xl mx-auto text-pretty">
-                Solicite una cotización del FJD AT2 y descubra cómo el
-                autoguiado puede transformar la eficiencia de su campo.
-              </p>
-              <a
-                href={WHATSAPP_QUOTE}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block mt-8 bg-black hover:bg-gray-900 text-white font-extrabold py-4 px-10 rounded-xl transition duration-300 transform hover:-translate-y-0.5 shadow-lg"
-              >
-                Solicitar cotización
-              </a>
-            </div>
-          </div>
-        </section>
+        <a className="button" href={WHATSAPP_QUOTE}>Cotizar FJD AT2</a></details></section>
       </main>
     </>
   );

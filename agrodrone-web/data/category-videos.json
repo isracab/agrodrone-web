@@ -1,5 +1,14 @@
 {
- "agriculture": {"video":"https://www-cdn.djiits.com/reactor/assets/_next/static/videos/ec42c957-dd34-483b-8545-802d3f6a5160.mp4","source":"https://ag.dji.com/es/t100"},
- "enterprise": {"video":"https://www-cdn.djiits.com/reactor/assets/_next/static/videos/b400a399-6861-4470-a5a3-cad7dee6b5c6.mp4","source":"https://enterprise.dji.com/es/matrice-5t"},
- "fjd": {"video":"https://1500006283.vod2.myqcloud.com/6c9ac49bvodcq1500006283/e16210875145403690592781319/dMEamhGzFoAA.mp4?autoplay=0","source":"https://agriculture.fjdynamics.com/es/products/fjd-at2-max-auto-steer-system"}
+  "agriculture": {
+    "video": "https://www-cdn.djiits.com/reactor/assets/_next/static/videos/ec42c957-dd34-483b-8545-802d3f6a5160.mp4",
+    "source": "https://ag.dji.com/es/t100"
+  },
+  "enterprise": {
+    "video": "https://www-cdn.djiits.com/reactor/assets/_next/static/videos/b400a399-6861-4470-a5a3-cad7dee6b5c6.mp4",
+    "source": "https://enterprise.dji.com/es/matrice-5t"
+  },
+  "fjd": {
+    "video": "/videos/fjd-banner.mp4",
+    "source": "https://agriculture.fjdynamics.com/es/products/fjd-at2-max-auto-steer-system"
+  }
 }

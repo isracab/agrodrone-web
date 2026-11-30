@@ -58,19 +58,19 @@
     "datasheet": "/fichas/dji-agras-t100.pdf",
     "images": [
       {
-        "src": "/images/agriculture/t100-1.jpg",
+        "src": "/images/agriculture/datasheets/t100-1.jpg",
         "alt": "DJI Agras T100 — vista del equipo en el campo"
       },
       {
-        "src": "/images/agriculture/t100-2.jpg",
+        "src": "/images/agriculture/datasheets/t100-2.jpg",
         "alt": "DJI Agras T100 — detalle y operación del equipo"
       },
       {
-        "src": "/images/agriculture/t100-3.jpg",
+        "src": "/images/agriculture/datasheets/t100-4.jpg",
         "alt": "DJI Agras T100 — aplicación agrícola"
       },
       {
-        "src": "/images/agriculture/t100-4.jpg",
+        "src": "/images/agriculture/datasheets/t100-5.jpg",
         "alt": "DJI Agras T100 — otra vista del modelo"
       }
     ]
@@ -134,7 +134,7 @@
     "datasheet": "/fichas/dji-agras-t70p.pdf",
     "images": [
       {
-        "src": "/images/agriculture/t70p-2.jpg",
+        "src": "/images/agriculture/datasheets/t70p-1.jpg",
         "alt": "DJI Agras T70P centrado durante la pulverización"
       },
       {
@@ -142,11 +142,11 @@
         "alt": "Detalle del sistema de esparcido del DJI Agras T70P"
       },
       {
-        "src": "/images/agriculture/t70p-3.jpg",
+        "src": "/images/agriculture/datasheets/t70p-3.jpg",
         "alt": "DJI Agras T70P — aplicación agrícola"
       },
       {
-        "src": "/images/agriculture/t70p-4.jpg",
+        "src": "/images/agriculture/datasheets/t70p-5.jpg",
         "alt": "DJI Agras T70P — otra vista del modelo"
       }
     ]
@@ -210,15 +210,15 @@
     "datasheet": "/fichas/dji-agras-t55.pdf",
     "images": [
       {
-        "src": "/images/agriculture/t55-1.jpg",
+        "src": "/images/agras-t55-01.jpg",
         "alt": "DJI Agras T55 — vista del equipo en el campo"
       },
       {
-        "src": "/images/agriculture/t55-2.jpg",
+        "src": "/images/agriculture/datasheets/t55-2.jpg",
         "alt": "DJI Agras T55 — detalle y operación del equipo"
       },
       {
-        "src": "/images/agriculture/t55-3.jpg",
+        "src": "/images/agriculture/datasheets/t55-4.jpg",
         "alt": "DJI Agras T55 — aplicación agrícola"
       },
       {
@@ -286,7 +286,7 @@
     "datasheet": "/fichas/dji-agras-t25p.pdf",
     "images": [
       {
-        "src": "/images/agriculture/t25p-1.jpg",
+        "src": "/images/agriculture/datasheets/t25p-1.jpg",
         "alt": "DJI Agras T25P — vista del equipo en el campo"
       },
       {
@@ -294,11 +294,11 @@
         "alt": "DJI Agras T25P en vuelo sobre el cultivo"
       },
       {
-        "src": "/images/agriculture/t25p-3.jpg",
+        "src": "/images/agriculture/datasheets/t25p-2.jpg",
         "alt": "DJI Agras T25P — aplicación agrícola"
       },
       {
-        "src": "/images/agriculture/t25p-4.jpg",
+        "src": "/images/agriculture/datasheets/t25p-5.jpg",
         "alt": "DJI Agras T25P — otra vista del modelo"
       }
     ]

@@ -1,3 +1,5 @@
+export const metadata = canonical("/");
+import { canonical } from "@/lib/metadata";
 import { SiteImage } from "@/components/site-image";
 import { HomeHero } from "@/components/home-hero";
 import Link from "next/link";
@@ -65,7 +67,7 @@ export default function Home() {
           </Link>
           <Link className="solution-card guidance" href="/fjdynamics/">
             <SiteImage
-              src="/images/fjd-portada.webp"
+              src="/images/fjd-official/at2-max-1.webp"
               alt="Sistema de autoguiado FJDynamics"
               loading="lazy"
             />
@@ -86,42 +88,6 @@ export default function Home() {
           </Link>
         </div>
       </section>
-      <section className="feature-band">
-        <div className="container feature-grid">
-          <div>
-            <p className="eyebrow">LA ELECCIÓN EMPIEZA CONTIGO</p>
-            <h2>
-              El equipo adecuado
-              <br />
-              para tu operación.
-            </h2>
-            <p>
-              Cuéntanos qué haces, dónde trabajas y qué necesitas resolver. Te
-              ayudamos a comparar las opciones del catálogo.
-            </p>
-            <Link href="/contacto/" className="button">
-              Encontrar mi solución
-            </Link>
-          </div>
-          <div className="service-list">
-            <article>
-              <h3>Explora con claridad</h3>
-              <p>Conoce las aplicaciones y características de cada línea.</p>
-            </article>
-            <article>
-              <h3>Compara tus opciones</h3>
-              <p>Relaciona el equipo con las necesidades de tu proyecto.</p>
-            </article>
-            <article>
-              <h3>Cotiza con un asesor</h3>
-              <p>
-                Confirma configuración, precio y disponibilidad directamente con
-                Agrodrone.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
       <section className="section container latest-section">
         <div className="section-heading">
           <div>
@@ -133,7 +99,7 @@ export default function Home() {
             </h2>
           </div>
           <p>
-            Descubre las novedades de nuestras líneas agrícola y Enterprise.
+            Próximamente en nuestra selección Enterprise.
           </p>
         </div>
         <div className="latest-grid">
@@ -157,23 +123,7 @@ export default function Home() {
               </Link>
             </div>
           </article>
-          <article className="latest-card">
-            <SiteImage
-              src="/images/agras-t55-01.jpg"
-              width="800"
-              height="600"
-              alt="DJI Agras T55"
-              loading="lazy"
-            />
-            <div>
-              <p className="eyebrow">DJI AGRICULTURE</p>
-              <h3>Agras T55</h3>
-              <p>Conoce el T55 y encuentra una configuración para tu campo.</p>
-              <Link href="/dji-agriculture/#t55" className="button outline">
-                Conocer Agras T55
-              </Link>
-            </div>
-          </article>
+
         </div>
       </section>
     </main>

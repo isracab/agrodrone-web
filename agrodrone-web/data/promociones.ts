@@ -17,20 +17,6 @@ export const PROMO_WHATSAPP = "5217352124994"
 
 export const promociones: Promocion[] = [
   {
-    id: "promo-t55-lanzamiento",
-    titulo: "Lanzamiento DJI Agras T55",
-    descripcion:
-      "Sé de los primeros en obtener el nuevo DJI Agras T55 con condiciones especiales de lanzamiento.",
-    imagen: "/images/promo-t55.png",
-    precio: "Condiciones de lanzamiento",
-    vigenciaInicio: "2026-01-01",
-    vigenciaFin: "2026-12-31",
-    whatsappMensaje:
-      "Hola, me interesa la promoción de lanzamiento del DJI Agras T55 que vi en su página",
-    productoLink: "/dji-agriculture/#t55",
-    destacada: true,
-  },
-  {
     id: "promo-t70p-verano",
     titulo: "Promoción de Verano — DJI Agras T70P",
     descripcion:
@@ -49,13 +35,13 @@ export const promociones: Promocion[] = [
     titulo: "Combo Exclusivo FJD AT2 MAX",
     descripcion:
       "Sistema de dirección automática AT2 MAX con RTK incluida de regalo. Oferta por tiempo limitado.",
-    imagen: "/images/promo-autoguiado.png",
+    imagen: "/images/fjd-official/at2-max-1.webp",
     precio: "$129,900 MXN",
     vigenciaInicio: "2026-01-01",
     vigenciaFin: "2026-12-31",
     whatsappMensaje:
       "Hola, me interesa el combo exclusivo del FJD AT2 MAX ($129,900 MXN + RTK) que vi en su página",
-    productoLink: "/productos/fjd-at2",
+    productoLink: "/fjdynamics/#fjd-at2-max",
     destacada: false,
   },
 ]

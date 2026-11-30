@@ -65,10 +65,10 @@ export function SiteHeader() {
               />
             </Link>
           ))}
-          <Link href="/promociones/" className="button button-small navigation-promotions" onClick={() => setOpen(false)}>Promociones vigentes</Link>
+          <Link href="/promociones/" className="navigation-secondary navigation-promotions" onClick={() => setOpen(false)}>Promociones vigentes</Link>
           <Link
             href="/contacto/"
-            className="button button-small navigation-contact"
+            className="navigation-secondary navigation-contact"
             aria-current={path.startsWith("/contacto") ? "page" : undefined}
             onClick={() => setOpen(false)}
           >

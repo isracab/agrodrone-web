@@ -27,13 +27,7 @@ export function QuoteLink({
       rel="noopener noreferrer"
       onClick={() => {
         onClick?.();
-        const w = window as typeof window & {
-          clarity?: (...args: unknown[]) => void;
-        };
-        w.clarity?.(
-          "event",
-          "whatsapp_" + product.toLowerCase().replace(/[^a-z0-9]/g, "_"),
-        );
+
       }}
     >
       <WhatsAppIcon />

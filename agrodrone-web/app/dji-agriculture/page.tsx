@@ -1,3 +1,4 @@
+import { canonical } from "@/lib/metadata";
 import { VideoCategoryHero } from "@/components/video-category-hero";
 import videos from "@/data/category-videos.json";
 import { publicPath } from "@/lib/site-path";
@@ -5,9 +6,8 @@ import type { Metadata } from "next";
 import { agrasProducts, formatKitPrice } from "@/lib/agras-products";
 import { QuoteLink } from "@/components/quote-link";
 import { ProductGallery } from "@/components/product-gallery";
-import { ProductivitySimulator } from "@/components/productivity-simulator";
 import { ComparisonTable } from "@/components/comparison-table";
-export const metadata: Metadata = {
+export const metadata: Metadata = { ...canonical("/dji-agriculture/"),
   title: "DJI Agriculture | Drones Agras",
   description:
     "Compara Agras T100, T70P, T55 y T25P. Fotos, fichas técnicas, capacidades y precios públicos de kit. Cotiza con Agrodrone.",
@@ -25,6 +25,7 @@ export default function Agriculture() {
           ))}
         </div>
       </nav>
+      <div className="section container"><ComparisonTable /></div>
       <section id="modelos" className="section container agras-catalog">
         <div className="section-heading">
           <div>
@@ -85,9 +86,7 @@ export default function Agriculture() {
                 <p className="eyebrow">DJI AGRICULTURE</p>
                 <h2>Agras {p.code}</h2>
                 <h3>{p.tagline}</h3>
-                {p.paragraphs.map((t) => (
-                  <p key={t}>{t}</p>
-                ))}
+                <p>{p.paragraphs[0]}</p>
                 <div className="agras-price-box">
                   <span>
                     {p.price === null
@@ -102,16 +101,11 @@ export default function Agriculture() {
                   </p>
                   <QuoteLink product={"DJI Agras " + p.code}>
                     Cotizar equipo
-                  </QuoteLink>
-                  <QuoteLink
-                    className="promotion-note"
-                    product={"promociones vigentes para DJI Agras " + p.code}
-                  >
-                    Consulta promociones vigentes vía WhatsApp
-                  </QuoteLink>
+                  </QuoteLink><p className="small">Consulta promociones vigentes al cotizar.</p>
                 </div>
               </div>
             </div>
+            <details className="product-details"><summary>Especificaciones, funciones y contenido del kit</summary>
             <dl className="agras-spec-grid">
               {p.specs.map(([label, value]) => (
                 <div key={label}>
@@ -120,7 +114,7 @@ export default function Agriculture() {
                 </div>
               ))}
             </dl>
-            <div className="agras-feature-grid">
+            <div className="agras-feature-grid">{p.paragraphs.slice(1).map(t => <p key={t}>{t}</p>)}
               {p.features.map((f) => (
                 <section key={f[0]}>
                   <h3>{f[0]}</h3>
@@ -143,25 +137,12 @@ export default function Agriculture() {
                 ))}
               </ul>
             </div>
-            <p className="agras-conditions">
-              Capacidades máximas sujetas a configuración y condiciones de
-              operación. Confirma accesorios, disponibilidad y condiciones
-              comerciales con un asesor. Consulta las especificaciones y sus
-              notas en{" "}
-              <a href={p.specSource} target="_blank" rel="noopener noreferrer">
-                DJI
-              </a>
-              .
-            </p>
+            <a className="source-link" href={p.specSource} target="_blank" rel="noopener noreferrer">Especificaciones oficiales DJI</a>
+            </details>
           </article>
         ))}
       </section>
-      <div className="simulation-wrap">
-        <div className="container">
-          <ProductivitySimulator />
-          <ComparisonTable />
-        </div>
-      </div>
+      <p className="container small section">Capacidades máximas sujetas a configuración y condiciones de operación. Los accesorios adicionales se cotizan por separado. Confirma disponibilidad, impuestos y condiciones comerciales con un asesor.</p>
     </main>
   );
 }

@@ -1,5 +1,6 @@
+import { canonical } from "@/lib/metadata";
 import type { Metadata } from "next";
-export const metadata: Metadata = { title: "Información de privacidad" };
+export const metadata: Metadata = { ...canonical("/aviso-de-privacidad/"), title: "Información de privacidad" };
 export default function Privacy() {
   return (
     <main id="contenido" className="section container prose">
@@ -18,16 +19,16 @@ export default function Privacy() {
       </p>
       <h2>Analítica opcional</h2>
       <p>
-        Microsoft Clarity solo se carga si está configurado y aceptas la
+        {process.env.NEXT_PUBLIC_CLARITY_ID ? <>Microsoft Clarity solo se carga si aceptas la
         analítica. Puede reconstruir interacciones y generar mapas de calor para
         mejorar el sitio. Los campos del formulario y su contenido se excluyen
-        de la captura mediante enmascaramiento.
+        de la captura mediante enmascaramiento.</> : <>La analítica de comportamiento está desactivada. Este sitio no carga Microsoft Clarity.</>}
       </p>
       <h2>Tu elección</h2>
       <p>
-        Puedes aceptar o rechazar la analítica y cambiar tu decisión desde
+        {process.env.NEXT_PUBLIC_CLARITY_ID ? <>Puedes aceptar o rechazar la analítica y cambiar tu decisión desde
         “Preferencias de privacidad”. La elección se recuerda en este navegador.
-        Al desactivarla, el sitio se recarga para detener la integración.
+        Al desactivarla, el sitio se recarga para detener la integración.</> : <>Si habilitamos analítica opcional, te pediremos tu consentimiento antes de cargarla.</>}
       </p>
       <h2>Servicios externos</h2>
       <p>

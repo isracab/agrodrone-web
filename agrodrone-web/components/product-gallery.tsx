@@ -11,7 +11,7 @@ export function ProductGallery({
 }) {
   const [index, setIndex] = useState(0);
   const id = useId();
-  const start = useRef<number | null>(null);
+  const start = useRef<{x:number;y:number} | null>(null);
   function move(delta: number) {
     setIndex((current) => (current + delta + images.length) % images.length);
   }
@@ -37,12 +37,12 @@ export function ProductGallery({
         className="gallery-frame"
         id={id}
         onTouchStart={(e) => {
-          start.current = e.changedTouches[0].clientX;
+          start.current = {x:e.changedTouches[0].clientX,y:e.changedTouches[0].clientY};
         }}
         onTouchEnd={(e) => {
           if (start.current !== null) {
-            const dx = e.changedTouches[0].clientX - start.current;
-            if (Math.abs(dx) > 45) move(dx < 0 ? 1 : -1);
+            const dx = e.changedTouches[0].clientX - start.current.x;
+            if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(e.changedTouches[0].clientY - start.current.y)) move(dx < 0 ? 1 : -1);
           }
           start.current = null;
         }}

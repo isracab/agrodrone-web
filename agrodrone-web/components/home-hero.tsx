@@ -124,11 +124,12 @@ export function HomeHero() {
                 (s.id === "at2-max" ? " guidance-hero-photo" : "")
               }
               src={s.image}
+              sizes="100vw"
               alt={s.alt}
               width="2560"
               height="1440"
               fetchPriority={i === 0 ? "high" : undefined}
-              loading="eager"
+              loading={i === 0 ? "eager" : "lazy"}
             />
             <div className="hero-shade" />
             <div className="container hero-copy">
