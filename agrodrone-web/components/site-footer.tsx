@@ -69,6 +69,7 @@ export function SiteFooter() {
         <div>
           <h2>Información</h2>
           <Link href="/contacto/">Contacto y sucursales</Link>
+          <Link href="/robotica/">Robótica</Link>
           <Link href="/promociones/">Promociones vigentes</Link>
         </div>
         <div className="footer-contacts">

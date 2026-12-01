@@ -1,7 +1,7 @@
 "use client";
 import { SiteImage } from "@/components/site-image";
 import { useId, useRef, useState } from "react";
-export type GalleryImage = { src: string; alt: string; cutout?: boolean };
+export type GalleryImage = { src: string; alt: string; cutout?: boolean; contain?: boolean };
 export function ProductGallery({
   images,
   label,
@@ -50,7 +50,7 @@ export function ProductGallery({
         {images.map((image, i) => (
           <div
             key={image.src}
-            className={"gallery-slide" + (image.cutout ? " studio-slide" : "")}
+            className={"gallery-slide" + (image.cutout ? " studio-slide" : "") + (image.contain ? " contain-slide" : "")}
             hidden={i !== index}
           >
             <SiteImage
@@ -62,7 +62,7 @@ export function ProductGallery({
             />
           </div>
         ))}
-        <button
+        {images.length > 1 && <><button
           type="button"
           className="gallery-arrow gallery-prev"
           onClick={() => move(-1)}
@@ -103,7 +103,7 @@ export function ProductGallery({
               strokeLinejoin="round"
             />
           </svg>
-        </button>
+        </button></>}
       </div>
       <span className="sr-only" aria-live="polite" aria-atomic="true">
         Foto {index + 1} de {images.length}

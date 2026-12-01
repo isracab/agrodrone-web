@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         "/dji-agriculture/",
         "/dji-enterprise/",
         "/fjdynamics/",
+        "/robotica/",
         "/contacto/",
         "/promociones/",
         "/aviso-de-privacidad/",

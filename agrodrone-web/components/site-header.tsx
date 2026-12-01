@@ -65,6 +65,7 @@ export function SiteHeader() {
               />
             </Link>
           ))}
+          <Link href="/robotica/" className="navigation-secondary navigation-robotics" aria-current={path.startsWith("/robotica/") ? "page" : undefined} onClick={() => setOpen(false)}>Robótica</Link>
           <Link href="/promociones/" className="navigation-secondary navigation-promotions" onClick={() => setOpen(false)}>Promociones vigentes</Link>
           <Link
             href="/contacto/"

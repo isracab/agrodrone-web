@@ -12,7 +12,7 @@ export default function Home() {
           <div>
             <p className="eyebrow">TECNOLOGÍA CON PROPÓSITO</p>
             <h2>
-              Tres líneas.
+              Cuatro líneas.
               <br />
               Más posibilidades.
             </h2>
@@ -85,6 +85,10 @@ export default function Home() {
               <p>Una nueva forma de conducir tu trabajo en el campo.</p>
               <span className="text-link">Descubrir el autoguiado</span>
             </div>
+          </Link>
+          <Link className="solution-card robotics" href="/robotica/">
+            <SiteImage src="/images/catalog/unitree-go2w.webp" alt="Robot Unitree Go2-W con ruedas" loading="lazy" />
+            <div><span className="eyebrow light">MOVILIDAD E INTEGRACIÓN</span><h3>Robótica</h3><p>Robots cuadrúpedos y soluciones de limpieza aérea.</p><span className="text-link">Explorar Robótica</span></div>
           </Link>
         </div>
       </section>

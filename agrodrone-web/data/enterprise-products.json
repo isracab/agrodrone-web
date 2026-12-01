@@ -1,0 +1,875 @@
+[
+  {
+    "id": "matrice-4e",
+    "title": "DJI Matrice 4E",
+    "category": "CARTOGRAFÍA Y LEVANTAMIENTOS",
+    "summary": "Captura cartográfica con sensor 4/3 y obturador mecánico, en una plataforma compacta para trabajo geoespacial.",
+    "metrics": [
+      [
+        "20 MP",
+        "SENSOR 4/3"
+      ],
+      [
+        "49 min",
+        "VUELO MÁX."
+      ],
+      [
+        "RTK",
+        "POSICIONAMIENTO"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Captura para fotogrametría",
+        "text": "La cámara principal con obturador mecánico ayuda a documentar superficies y generar proyectos cartográficos. Las cámaras de acercamiento complementan la inspección visual."
+      },
+      {
+        "title": "Trabajo en campo",
+        "text": "Integra telémetro láser y posicionamiento RTK. Consulta con Tello la solución de procesamiento y correcciones para tu proyecto."
+      }
+    ],
+    "specs": [
+      [
+        "Cámara principal",
+        "4/3 CMOS; 20 MP; obturador mecánico"
+      ],
+      [
+        "Cámaras de acercamiento",
+        "48 MP; equivalentes a 70 y 168 mm"
+      ],
+      [
+        "Vuelo máximo",
+        "49 min con hélices estándar; 46 min con hélices de bajo ruido"
+      ],
+      [
+        "Peso de referencia",
+        "1219 g con batería, hélices estándar y microSD"
+      ],
+      [
+        "Temperatura de operación",
+        "-10 a 40 °C"
+      ]
+    ],
+    "source": "https://enterprise.dji.com/matrice-4-series/specs",
+    "images": [
+      {
+        "src": "/images/enterprise/matrice-4-series-hq-1.jpg",
+        "alt": "matrice 4 series · imagen oficial DJI"
+      },
+      {
+        "src": "/images/enterprise/matrice-4-series-hq-2.jpg",
+        "alt": "matrice 4 series · imagen oficial DJI"
+      },
+      {
+        "src": "/images/enterprise/matrice-4-series-hq-3.jpg",
+        "alt": "matrice 4 series · imagen oficial DJI"
+      }
+    ],
+    "notes": [
+      "La autonomía máxima se obtiene en ensayos controlados, sin viento y hasta agotar la batería. Varía con el entorno, la carga y la operación."
+    ],
+    "pdf": "/fichas/dji-matrice-4e.pdf",
+    "pdfModel": "DJI Matrice 4E"
+  },
+  {
+    "id": "matrice-4t",
+    "title": "DJI Matrice 4T",
+    "category": "INSPECCIÓN TÉRMICA",
+    "summary": "Observación visible y térmica para revisar instalaciones, localizar puntos de interés y documentar misiones.",
+    "metrics": [
+      [
+        "640 × 512",
+        "TÉRMICA NATIVA"
+      ],
+      [
+        "48 MP",
+        "CÁMARA VISIBLE"
+      ],
+      [
+        "49 min",
+        "VUELO MÁX."
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Información visible y térmica",
+        "text": "Combina tres cámaras visibles con termografía para inspección y respuesta. La medición puntual y por área permite comparar temperaturas."
+      },
+      {
+        "title": "Observación nocturna",
+        "text": "La iluminación infrarroja y las herramientas de observación ayudan al trabajo con poca luz. La interpretación térmica depende del material y de la configuración."
+      }
+    ],
+    "specs": [
+      [
+        "Cámaras visibles",
+        "Gran angular, telemedia y teleobjetivo; 48 MP cada una"
+      ],
+      [
+        "Sensor térmico",
+        "640 × 512 píxeles a 30 Hz"
+      ],
+      [
+        "Salida térmica mejorada",
+        "1280 × 1024 con superresolución; no es resolución nativa"
+      ],
+      [
+        "Medición térmica",
+        "Puntual y por área"
+      ],
+      [
+        "Vuelo máximo",
+        "49 min con hélices estándar"
+      ]
+    ],
+    "source": "https://enterprise.dji.com/matrice-4-series/specs",
+    "images": [
+      {
+        "src": "/images/enterprise/matrice-4-series-hq-1.jpg",
+        "alt": "matrice 4 series · imagen oficial DJI"
+      },
+      {
+        "src": "/images/enterprise/matrice-4-series-hq-2.jpg",
+        "alt": "matrice 4 series · imagen oficial DJI"
+      },
+      {
+        "src": "/images/enterprise/matrice-4-series-hq-3.jpg",
+        "alt": "matrice 4 series · imagen oficial DJI"
+      }
+    ],
+    "notes": [
+      "La autonomía máxima se obtiene en ensayos controlados, sin viento y hasta agotar la batería. Varía con el entorno, la carga y la operación."
+    ],
+    "pdf": "/fichas/dji-matrice-4t.pdf",
+    "pdfModel": "DJI Matrice 4T"
+  },
+  {
+    "id": "matrice-4d-plus",
+    "title": "DJI Matrice 4D · Plus",
+    "category": "OPERACIÓN REMOTA Y CARTOGRAFÍA",
+    "summary": "Cámaras visibles para levantamientos en un equipo compatible con Dock 3.",
+    "metrics": [
+      [
+        "54 min",
+        "VUELO MÁX."
+      ],
+      [
+        "IP55",
+        "AERONAVE"
+      ],
+      [
+        "20 MP",
+        "SENSOR 4/3"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Configuración de trabajo",
+        "text": "Con Dock 3 realiza misiones remotas mediante FlightHub 2. También admite operación independiente con DJI RC Plus 2 Enterprise."
+      },
+      {
+        "title": "Paquete comercial",
+        "text": "La denominación Plus corresponde al catálogo comercial. Confirma con el ingeniero Tello los accesorios y la cobertura Care incluidos."
+      }
+    ],
+    "specs": [
+      [
+        "Modelo oficial DJI",
+        "Matrice 4D"
+      ],
+      [
+        "Vuelo máximo",
+        "54 min"
+      ],
+      [
+        "Protección",
+        "IP55"
+      ],
+      [
+        "Cámara principal",
+        "20 MP; sensor 4/3; obturador mecánico"
+      ],
+      [
+        "Térmica nativa",
+        "Sin cámara térmica"
+      ],
+      [
+        "Operación",
+        "Dock 3 o DJI RC Plus 2 Enterprise"
+      ]
+    ],
+    "source": "https://enterprise.dji.com/dock-3/specs",
+    "images": [
+      {
+        "src": "/images/catalog/matrice-4d-camera.webp",
+        "alt": "Cámaras del Matrice 4D"
+      },
+      {
+        "src": "/images/catalog/matrice-4d-flight.webp",
+        "alt": "Serie Matrice 4D en inspección"
+      }
+    ],
+    "notes": [
+      "La autonomía máxima se obtiene en ensayos controlados, sin viento y hasta agotar la batería. Varía con el entorno, la carga y la operación."
+    ],
+    "catalogName": "DJI MATRICE 4D PLUS",
+    "pdf": "/fichas/dji-matrice-4d.pdf",
+    "pdfModel": "DJI Matrice 4D"
+  },
+  {
+    "id": "matrice-4td-plus",
+    "title": "DJI Matrice 4TD · Plus",
+    "category": "OPERACIÓN REMOTA Y TERMOGRAFÍA",
+    "summary": "Cámaras visibles y térmica en un equipo compatible con Dock 3.",
+    "metrics": [
+      [
+        "54 min",
+        "VUELO MÁX."
+      ],
+      [
+        "IP55",
+        "AERONAVE"
+      ],
+      [
+        "640 × 512",
+        "TÉRMICA NATIVA"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Configuración de trabajo",
+        "text": "Con Dock 3 realiza misiones remotas mediante FlightHub 2. También admite operación independiente con DJI RC Plus 2 Enterprise."
+      },
+      {
+        "title": "Paquete comercial",
+        "text": "La denominación Plus corresponde al catálogo comercial. Confirma con el ingeniero Tello los accesorios y la cobertura Care incluidos."
+      }
+    ],
+    "specs": [
+      [
+        "Modelo oficial DJI",
+        "Matrice 4TD"
+      ],
+      [
+        "Vuelo máximo",
+        "54 min"
+      ],
+      [
+        "Protección",
+        "IP55"
+      ],
+      [
+        "Cámara principal",
+        "48 MP; sensor 1/1.3″"
+      ],
+      [
+        "Térmica nativa",
+        "640 × 512 a 30 Hz"
+      ],
+      [
+        "Operación",
+        "Dock 3 o DJI RC Plus 2 Enterprise"
+      ]
+    ],
+    "source": "https://enterprise.dji.com/dock-3/specs",
+    "images": [
+      {
+        "src": "/images/catalog/matrice-4td-camera.webp",
+        "alt": "Cámaras del Matrice 4TD"
+      },
+      {
+        "src": "/images/catalog/matrice-4d-flight.webp",
+        "alt": "Serie Matrice 4D en inspección"
+      }
+    ],
+    "notes": [
+      "La autonomía máxima se obtiene en ensayos controlados, sin viento y hasta agotar la batería. Varía con el entorno, la carga y la operación."
+    ],
+    "catalogName": "DJI MATRICE 4TDPLUS",
+    "pdf": "/fichas/dji-matrice-4td.pdf",
+    "pdfModel": "DJI Matrice 4TD"
+  },
+  {
+    "id": "matrice-4td-plus-rc",
+    "title": "DJI Matrice 4TD · Plus con RC",
+    "category": "OPERACIÓN REMOTA Y TERMOGRAFÍA",
+    "summary": "Cámaras visibles y térmica en un equipo compatible con Dock 3.",
+    "metrics": [
+      [
+        "54 min",
+        "VUELO MÁX."
+      ],
+      [
+        "IP55",
+        "AERONAVE"
+      ],
+      [
+        "640 × 512",
+        "TÉRMICA NATIVA"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Configuración de trabajo",
+        "text": "Con Dock 3 realiza misiones remotas mediante FlightHub 2. También admite operación independiente con DJI RC Plus 2 Enterprise."
+      },
+      {
+        "title": "Paquete comercial",
+        "text": "La variante con RC permite solicitar un paquete para operación independiente. Tello confirmará el control y los accesorios incluidos."
+      }
+    ],
+    "specs": [
+      [
+        "Modelo oficial DJI",
+        "Matrice 4TD"
+      ],
+      [
+        "Vuelo máximo",
+        "54 min"
+      ],
+      [
+        "Protección",
+        "IP55"
+      ],
+      [
+        "Cámara principal",
+        "48 MP; sensor 1/1.3″"
+      ],
+      [
+        "Térmica nativa",
+        "640 × 512 a 30 Hz"
+      ],
+      [
+        "Operación",
+        "Dock 3 o DJI RC Plus 2 Enterprise"
+      ]
+    ],
+    "source": "https://enterprise.dji.com/dock-3/specs",
+    "images": [
+      {
+        "src": "/images/catalog/matrice-4td-camera.webp",
+        "alt": "Cámaras del Matrice 4TD"
+      },
+      {
+        "src": "/images/catalog/matrice-4d-flight.webp",
+        "alt": "Serie Matrice 4D en inspección"
+      }
+    ],
+    "notes": [
+      "La autonomía máxima se obtiene en ensayos controlados, sin viento y hasta agotar la batería. Varía con el entorno, la carga y la operación."
+    ],
+    "catalogName": "DJI MATRICE 4TDPLUS CON RC",
+    "pdf": "/fichas/dji-matrice-4td.pdf",
+    "pdfModel": "DJI Matrice 4TD"
+  },
+  {
+    "id": "matrice-400",
+    "title": "DJI Matrice 400",
+    "category": "PLATAFORMA INDUSTRIAL",
+    "summary": "Una plataforma para integrar sensores y cargas útiles en inspección, levantamiento y documentación de infraestructura.",
+    "metrics": [
+      [
+        "59 min",
+        "VUELO MÁX."
+      ],
+      [
+        "6 kg",
+        "CARGA MÁX."
+      ],
+      [
+        "IP55",
+        "PROTECCIÓN"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Sensores para cada misión",
+        "text": "La plataforma admite cargas útiles compatibles para captura visible, termografía y levantamiento LiDAR. La selección del sensor determina las capacidades del conjunto."
+      },
+      {
+        "title": "Percepción del entorno",
+        "text": "Combina visión omnidireccional, LiDAR y radar de ondas milimétricas para apoyar la detección de obstáculos. Dispone de cuatro puertos E-Port V2 para integración."
+      }
+    ],
+    "specs": [
+      [
+        "Vuelo máximo de referencia",
+        "59 min con Zenmuse H30T, a 10 m/s y sin viento"
+      ],
+      [
+        "Carga útil máxima",
+        "6 kg en el tercer conector, bajo las condiciones de DJI"
+      ],
+      [
+        "Peso máximo al despegue",
+        "15.8 kg"
+      ],
+      [
+        "Protección",
+        "IP55"
+      ],
+      [
+        "Temperatura de operación",
+        "-20 a 50 °C sin radiación solar"
+      ]
+    ],
+    "source": "https://enterprise.dji.com/matrice-400/specs",
+    "images": [
+      {
+        "src": "/images/enterprise/matrice-400-hq-1.jpg",
+        "alt": "matrice 400 · imagen oficial DJI"
+      },
+      {
+        "src": "/images/enterprise/matrice-400-hq-2.jpg",
+        "alt": "matrice 400 · imagen oficial DJI"
+      },
+      {
+        "src": "/images/enterprise/matrice-400-hq-3.jpg",
+        "alt": "matrice 400 · imagen oficial DJI"
+      }
+    ],
+    "notes": [
+      "La capacidad de carga disminuye con la altitud. Confirma sensor, montaje y límites de la configuración con Tello."
+    ],
+    "pdf": "/fichas/dji-matrice-400.pdf",
+    "pdfModel": "DJI Matrice 400"
+  },
+  {
+    "id": "dock-3",
+    "title": "DJI Dock 3",
+    "category": "ESTACIÓN PARA OPERACIÓN REMOTA",
+    "summary": "Una base para desplegar, recargar y coordinar misiones con Matrice 4D y 4TD desde FlightHub 2.",
+    "metrics": [
+      [
+        "IP56",
+        "ESTACIÓN"
+      ],
+      [
+        "27 min",
+        "CARGA 15–95 %"
+      ],
+      [
+        "4D / 4TD",
+        "COMPATIBILIDAD"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Misiones desde la base",
+        "text": "Permite organizar tareas remotas y recargar la aeronave entre operaciones. Admite instalaciones fijas y despliegues sobre vehículo según los requisitos de DJI."
+      },
+      {
+        "title": "Información del entorno",
+        "text": "Integra sensores meteorológicos y cámaras para supervisar la estación. La instalación requiere conectividad, energía y evaluación del sitio."
+      }
+    ],
+    "specs": [
+      [
+        "Aeronaves compatibles",
+        "DJI Matrice 4D y 4TD"
+      ],
+      [
+        "Protección de estación",
+        "IP56"
+      ],
+      [
+        "Temperatura de operación",
+        "-30 a 50 °C"
+      ],
+      [
+        "Peso sin aeronave",
+        "55 kg"
+      ],
+      [
+        "Tiempo de carga de referencia",
+        "27 min del 15 al 95 %, a 25 °C"
+      ],
+      [
+        "Software",
+        "DJI FlightHub 2"
+      ]
+    ],
+    "source": "https://enterprise.dji.com/dock-3/specs",
+    "images": [
+      {
+        "src": "/images/enterprise/dock-3-hq-1.jpg",
+        "alt": "dock 3 · imagen oficial DJI"
+      },
+      {
+        "src": "/images/enterprise/dock-3-hq-2.jpg",
+        "alt": "dock 3 · imagen oficial DJI"
+      },
+      {
+        "src": "/images/enterprise/dock-3-hq-3.jpg",
+        "alt": "dock 3 · imagen oficial DJI"
+      }
+    ],
+    "notes": [
+      "La estación y la aeronave tienen límites de operación distintos. Confirma instalación, licencias y componentes del paquete."
+    ],
+    "pdf": "/fichas/dji-dock-3.pdf",
+    "pdfModel": "DJI Dock 3"
+  },
+  {
+    "id": "matrice-5td",
+    "title": "DJI Matrice 5TD",
+    "category": "OPERACIÓN REMOTA · DOCK 4",
+    "summary": "Captura térmica de alta resolución y cámaras visibles para misiones remotas con DJI Dock 4.",
+    "metrics": [
+      [
+        "1280 × 1024",
+        "TÉRMICA NATIVA"
+      ],
+      [
+        "59 min",
+        "VUELO MÁX."
+      ],
+      [
+        "IP55",
+        "AERONAVE"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Observación multimodal",
+        "text": "Combina cámaras visibles con termografía y telémetro láser. La percepción integra LiDAR, visión y radar."
+      },
+      {
+        "title": "Configuración de operación",
+        "text": "El Matrice 5TD forma parte de la solución Dock 4 para misiones remotas. Confirma con Tello la estación y los componentes necesarios."
+      }
+    ],
+    "specs": [
+      [
+        "Modelo oficial",
+        "DJI Matrice 5TD"
+      ],
+      [
+        "Vuelo máximo",
+        "59 min sin carga, a 15 m/s y sin viento"
+      ],
+      [
+        "Sensor térmico",
+        "1280 × 1024 a 30 Hz"
+      ],
+      [
+        "Protección",
+        "IP55"
+      ],
+      [
+        "Base de operación",
+        "DJI Dock 4"
+      ],
+      [
+        "Control remoto manual",
+        "No compatible según FAQ oficial DJI"
+      ]
+    ],
+    "source": "https://enterprise.dji.com/dock-4/specs",
+    "images": [
+      {
+        "src": "/images/catalog/matrice-5td-flight.webp",
+        "alt": "Matrice 5TD en vuelo · imagen oficial DJI"
+      },
+      {
+        "src": "/images/catalog/matrice-5td-inspection.webp",
+        "alt": "Matrice 5TD en inspección de infraestructura"
+      }
+    ],
+    "notes": [
+      "Los 59 minutos corresponden a una prueba de batería del 100 al 0 %. El tiempo disponible para la misión depende de las reservas y condiciones."
+    ],
+    "catalogName": "DJI MATRICE 5TD",
+    "pdf": "/fichas/dji-matrice-5td.pdf",
+    "pdfModel": "DJI Matrice 5TD"
+  },
+  {
+    "id": "matrice-5td-plus-rc",
+    "title": "DJI Matrice 5TD · configuración por confirmar",
+    "category": "OPERACIÓN REMOTA · DOCK 4",
+    "summary": "Captura térmica de alta resolución y cámaras visibles para misiones remotas con DJI Dock 4.",
+    "metrics": [
+      [
+        "1280 × 1024",
+        "TÉRMICA NATIVA"
+      ],
+      [
+        "59 min",
+        "VUELO MÁX."
+      ],
+      [
+        "IP55",
+        "AERONAVE"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Observación multimodal",
+        "text": "Combina cámaras visibles con termografía y telémetro láser. La percepción integra LiDAR, visión y radar."
+      },
+      {
+        "title": "Configuración de operación",
+        "text": "DJI indica que el Matrice 5TD no admite vuelo manual con control remoto. La entrada «5TDPLUS CON RC» del catálogo requiere confirmar con Tello el modelo y el paquete."
+      }
+    ],
+    "specs": [
+      [
+        "Modelo oficial",
+        "DJI Matrice 5TD"
+      ],
+      [
+        "Vuelo máximo",
+        "59 min sin carga, a 15 m/s y sin viento"
+      ],
+      [
+        "Sensor térmico",
+        "1280 × 1024 a 30 Hz"
+      ],
+      [
+        "Protección",
+        "IP55"
+      ],
+      [
+        "Base de operación",
+        "DJI Dock 4"
+      ],
+      [
+        "Control remoto manual",
+        "No compatible según FAQ oficial DJI"
+      ]
+    ],
+    "source": "https://enterprise.dji.com/dock-4/faq",
+    "images": [
+      {
+        "src": "/images/catalog/matrice-5td-flight.webp",
+        "alt": "Matrice 5TD en vuelo · imagen oficial DJI"
+      },
+      {
+        "src": "/images/catalog/matrice-5td-inspection.webp",
+        "alt": "Matrice 5TD en inspección de infraestructura"
+      }
+    ],
+    "notes": [
+      "Los 59 minutos corresponden a una prueba de batería del 100 al 0 %. El tiempo disponible para la misión depende de las reservas y condiciones."
+    ],
+    "catalogName": "DJI MATRICE 5TDPLUS CON RC",
+    "pdf": "/fichas/dji-matrice-5td.pdf",
+    "pdfModel": "DJI Matrice 5TD"
+  },
+  {
+    "id": "mavic-3-multiespectral",
+    "title": "DJI Mavic 3 Multiespectral",
+    "category": "CAPTURA MULTIESPECTRAL",
+    "summary": "Captura RGB y cuatro bandas multiespectrales para documentar parcelas y apoyar el análisis de vegetación.",
+    "metrics": [
+      [
+        "20 MP",
+        "RGB"
+      ],
+      [
+        "4 × 5 MP",
+        "MULTIESPECTRAL"
+      ],
+      [
+        "43 min",
+        "VUELO MÁX."
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Dos formas de observar el campo",
+        "text": "Combina imágenes RGB con bandas verde, roja, borde rojo e infrarrojo cercano. Los datos permiten generar mapas e índices de vegetación en un flujo de procesamiento compatible."
+      },
+      {
+        "title": "Captura georreferenciada",
+        "text": "El módulo RTK apoya la georreferenciación. La cámara RGB cuenta con obturador mecánico y el sensor de luz solar registra información para compensar cambios de iluminación."
+      }
+    ],
+    "specs": [
+      [
+        "Cámara RGB",
+        "4/3 CMOS; 20 MP; obturador mecánico"
+      ],
+      [
+        "Cámaras multiespectrales",
+        "Cuatro sensores de 5 MP: G/R/RE/NIR"
+      ],
+      [
+        "Vuelo máximo",
+        "43 min sin viento"
+      ],
+      [
+        "Peso de referencia",
+        "951 g con hélices y módulo RTK"
+      ],
+      [
+        "Temperatura de operación",
+        "-10 a 40 °C"
+      ]
+    ],
+    "source": "https://ag.dji.com/mavic-3-m/specs",
+    "images": [
+      {
+        "src": "/images/catalog/mavic-3m.webp",
+        "alt": "DJI Mavic 3 Multiespectral · imagen oficial"
+      }
+    ],
+    "notes": [
+      "La autonomía máxima se obtiene en ensayos controlados, sin viento y hasta agotar la batería. Varía con el entorno, la carga y la operación."
+    ],
+    "pdf": "/fichas/dji-mavic-3-multiespectral.pdf",
+    "pdfModel": "DJI Mavic 3 Multiespectral"
+  },
+  {
+    "id": "matrice-5t",
+    "title": "DJI Matrice 5T",
+    "category": "DJI ENTERPRISE",
+    "summary": "Plataforma con imagen visible y térmica para inspección, búsqueda y documentación de misiones. Disponibilidad en Agrodrone por confirmar.",
+    "metrics": [
+      [
+        "1280 × 1024",
+        "TÉRMICA NATIVA"
+      ],
+      [
+        "59 min",
+        "VUELO MÁX."
+      ],
+      [
+        "IP55",
+        "PROTECCIÓN"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Captura visible y térmica",
+        "text": "Combina tres cámaras visibles de 50 MP con una térmica nativa de 1280 × 1024. El modo UHR genera salida de 2560 × 2048; no cambia la resolución nativa del sensor."
+      },
+      {
+        "title": "Percepción y operación",
+        "text": "Integra LiDAR, radar y visión omnidireccional. El modelo de operación manual utiliza DJI RC Plus 3 Enterprise; es distinto del Matrice 5TD para Dock 4."
+      }
+    ],
+    "specs": [
+      [
+        "Vuelo máximo",
+        "59 minutos, según condiciones de ensayo DJI"
+      ],
+      [
+        "Cámaras visibles",
+        "Gran angular, telemedia y teleobjetivo; 50 MP"
+      ],
+      [
+        "Térmica nativa",
+        "1280 × 1024 a 30 Hz"
+      ],
+      [
+        "Salida térmica UHR",
+        "2560 × 2048"
+      ],
+      [
+        "Protección",
+        "IP55"
+      ],
+      [
+        "Control compatible",
+        "DJI RC Plus 3 Enterprise"
+      ]
+    ],
+    "source": "https://enterprise.dji.com/matrice-5t/specs",
+    "images": [
+      {
+        "src": "/images/enterprise/matrice-5t-hq-1.jpg",
+        "alt": "DJI Matrice 5T · imagen oficial DJI"
+      },
+      {
+        "src": "/images/enterprise/matrice-5t-hq-2.jpg",
+        "alt": "DJI Matrice 5T · imagen oficial DJI"
+      },
+      {
+        "src": "/images/enterprise/matrice-5t-hq-3.jpg",
+        "alt": "DJI Matrice 5T · imagen oficial DJI"
+      }
+    ],
+    "notes": [
+      "Los máximos de autonomía dependen del entorno y la configuración. Confirma disponibilidad, componentes y condiciones con Tello."
+    ],
+    "pdf": "/fichas/dji-matrice-5t.pdf",
+    "pdfModel": "DJI Matrice 5T"
+  },
+  {
+    "id": "zenmuse-l3",
+    "title": "DJI Zenmuse L3",
+    "category": "DJI ENTERPRISE",
+    "summary": "Carga útil LiDAR para levantamiento geoespacial con Matrice 400, cámaras RGB y sistema de posicionamiento y orientación.",
+    "metrics": [
+      [
+        "1535 nm",
+        "LÁSER"
+      ],
+      [
+        "2 × 100 MP",
+        "CÁMARAS RGB"
+      ],
+      [
+        "M400",
+        "PLATAFORMA"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Captura del terreno",
+        "text": "Combina LiDAR de largo alcance, dos cámaras RGB y un sistema POS para generar datos geoespaciales. La planificación y el procesamiento forman parte de la precisión del resultado."
+      },
+      {
+        "title": "Flujo de procesamiento",
+        "text": "La captura se realiza con DJI Pilot 2 y el procesamiento con DJI Terra. Los datos pueden continuar hacia DJI Modify y flujos de trabajo compatibles."
+      }
+    ],
+    "specs": [
+      [
+        "Láser",
+        "1535 nm"
+      ],
+      [
+        "Cámaras RGB",
+        "Dos cámaras de 100 MP con sensor 4/3"
+      ],
+      [
+        "Modos de barrido",
+        "Lineal, estrella y no repetitivo"
+      ],
+      [
+        "Sistema de orientación",
+        "POS; actualización de 200 Hz"
+      ],
+      [
+        "Almacenamiento",
+        "CFexpress Tipo B"
+      ],
+      [
+        "Integración",
+        "DJI Matrice 400 con montaje compatible"
+      ]
+    ],
+    "source": "https://enterprise.dji.com/zenmuse-l3/specs",
+    "images": [
+      {
+        "src": "/images/enterprise/zenmuse-l3-hq-1.jpg",
+        "alt": "DJI Zenmuse L3 · imagen oficial DJI"
+      },
+      {
+        "src": "/images/enterprise/zenmuse-l3-hq-2.jpg",
+        "alt": "DJI Zenmuse L3 · imagen oficial DJI"
+      },
+      {
+        "src": "/images/enterprise/zenmuse-l3-hq-3.jpg",
+        "alt": "DJI Zenmuse L3 · imagen oficial DJI"
+      }
+    ],
+    "notes": [
+      "Los alcances y precisiones publicados dependen de altura, reflectividad, velocidad y condiciones de prueba. Consulta las notas completas de DJI para planificar la misión."
+    ],
+    "pdf": "/fichas/dji-zenmuse-l3.pdf",
+    "pdfModel": "DJI Zenmuse L3"
+  }
+]

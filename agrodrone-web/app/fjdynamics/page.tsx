@@ -6,9 +6,9 @@ import { FjdHero } from "@/components/fjd-hero";
 
 
 export const metadata: Metadata = { ...canonical("/fjdynamics/"),
-  title: "FJD AT2 MAX y AT2 - Sistemas de Autoguiado",
+  title: "FJDynamics - Autoguiado, nivelación y pulverización",
   description:
-    "FJD AT2, sistema de autoguiado de FJDynamics con precisión de 2.5 cm combinando GNSS y RTK. Compatible con amplia gama de maquinaria e implementos agrícolas.",
+    "Conoce FJD AT2 MAX, AL02 y ATS: sistemas de autoguiado, nivelación de terrenos 3D y pulverización de precisión. Consulta funciones y descarga sus folletos PDF.",
 };
 
 const WHATSAPP_NUMBER = "5217352124994";
@@ -104,7 +104,7 @@ export default function FjdAt2Page() {
       <main id="contenido" className="original-fjd bg-slate-950 text-white">
         {/* Hero with background video */}
         <FjdHero />
-        <section className="container"><AdditionalProduct id="fjd-at2-max" /></section>
+        <section className="container" aria-label="Productos FJDynamics"><AdditionalProduct id="fjd-at2-max" /><AdditionalProduct id="fjd-al02" /><AdditionalProduct id="fjd-ats" /></section>
         <section className="container section"><h2>AT2 MAX y AT2: elige tu configuración</h2><p>AT2 MAX incorpora una terminal de 12.1 pulgadas, pantalla dividida y visualización ISOBUS de hasta 24 secciones. El AT2 es otra opción de autoguiado; sus prestaciones se detallan por separado.</p><details className="product-details"><summary>Consultar las funciones del modelo FJD AT2</summary>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-20">

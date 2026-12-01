@@ -145,16 +145,16 @@
     ],
     "metrics": [
       [
+        "2.5 cm",
+        "PRECISIÓN RTK"
+      ],
+      [
         "12.1″",
         "PANTALLA"
       ],
       [
-        "RTK",
-        "GUIADO"
-      ],
-      [
-        "24",
-        "SECCIONES EN VISTA"
+        "ISOBUS",
+        "IMPLEMENTOS"
       ]
     ],
     "sections": [
@@ -169,6 +169,14 @@
       {
         "title": "ISOBUS y accesorios",
         "text": "La interfaz UT ISOBUS puede mostrarse a pantalla completa y visualizar hasta 24 secciones a la vez. Se puede combinar con una cámara con cable y visión nocturna por infrarrojos, así como con Easy Control para activar o desactivar el autoguiado y controlar funciones habituales. Estos accesorios requieren confirmar compatibilidad y configuración."
+      },
+      {
+        "title": "Rendimiento y gestión del trabajo",
+        "text": "El terminal incorpora 4 GB de RAM y 64 GB de almacenamiento. La pantalla de 12.1 pulgadas amplía el área visible un 46 % respecto al AT2 estándar. La conexión con FMS permite gestionar campos, vehículos, implementos, tareas y registros operativos, con transferencia de datos en tiempo real y soporte de archivos GIS."
+      },
+      {
+        "title": "Actualización de equipos existentes",
+        "text": "El fabricante ofrece paquetes para actualizar sistemas AT2, AS2 y AH2 al AT2 MAX. La solución admite soporte en línea y actualizaciones OTA, además de opciones de dirección eléctrica, hidráulica y para vehículos preparados, con los accesorios correspondientes."
       }
     ],
     "specs": [
@@ -219,14 +227,282 @@
       [
         "Paquete de actualización",
         "Para AT2, AS2 y AH2; sujeto a compatibilidad"
+      ],
+      [
+        "Precisión RTK de referencia",
+        "2.5 cm"
+      ],
+      [
+        "Pantalla táctil",
+        "1280 × 800 píxeles; 10 puntos"
+      ],
+      [
+        "Memoria",
+        "4 GB RAM; 64 GB ROM"
+      ],
+      [
+        "Conectividad del terminal",
+        "4G y Wi-Fi de 2.4 GHz"
+      ],
+      [
+        "Alimentación del terminal",
+        "9–36 V"
+      ],
+      [
+        "Protección del terminal",
+        "IP67"
+      ],
+      [
+        "Temperatura de operación del terminal",
+        "-20 a 70 °C"
+      ],
+      [
+        "Idiomas",
+        "31"
       ]
     ],
     "notes": [
-      "La ficha se basa en el sitio del AT2 MAX. Las prestaciones y los valores de la versión AT2 no se trasladan automáticamente a este modelo. Confirma las condiciones de precisión, señal y servicios disponibles en tu zona.",
-      "La visualización de hasta 24 secciones describe la interfaz ISOBUS publicada por FJDynamics. La funcionalidad operativa depende del implemento compatible, las conexiones y la configuración.",
-      "Revisa la compatibilidad del vehículo, del implemento y de los accesorios con un asesor. Las funciones de giro, actualización y posicionamiento deben configurarse y verificarse para las condiciones de trabajo."
+      "La precisión RTK requiere correcciones y condiciones de recepción adecuadas.",
+      "Los accesorios y paquetes de actualización dependen de la configuración y compatibilidad del equipo."
     ],
     "source": "https://agriculture.fjdynamics.com/es/products/fjd-at2-max-auto-steer-system",
-    "specSource": "https://agriculture.fjdynamics.com/es/products/fjd-at2-max-auto-steer-system"
+    "specSource": "https://agriculture.fjdynamics.com/es/products/fjd-at2-max-auto-steer-system",
+    "category": "AUTOGUIADO",
+    "pdfDescription": "Folleto oficial FJDynamics en español · 6 páginas."
+  },
+  {
+    "id": "fjd-al02",
+    "title": "FJD AL02",
+    "brand": "fjdynamics",
+    "category": "NIVELACIÓN DE TERRENOS",
+    "summary": "Sistema de nivelación de terrenos 3D con posicionamiento GNSS, diseño de pendientes y control automático de la cuchilla.",
+    "images": [
+      {
+        "src": "/images/fjd-official/fjd-al02-campo.webp",
+        "caption": "FJD AL02 en trabajo de campo"
+      },
+      {
+        "src": "/images/fjd-official/fjd-al02-componentes.webp",
+        "caption": "Componentes del FJD AL02"
+      }
+    ],
+    "metrics": [
+      [
+        "3D",
+        "NIVELACIÓN"
+      ],
+      [
+        "GNSS",
+        "POSICIONAMIENTO"
+      ],
+      [
+        "10.1″",
+        "PANTALLA"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Topografía y control automático",
+        "text": "Realiza levantamientos topográficos y diseña superficies niveladas o inclinadas con el mínimo movimiento de tierras. El posicionamiento GNSS y los algoritmos de control ajustan automáticamente la cuchilla para ejecutar el diseño del terreno."
+      },
+      {
+        "title": "Diseño para riego y drenaje",
+        "text": "Permite ajustar la elevación objetivo, la dirección del flujo de agua, la pendiente y la relación corte-llenado. Admite terrenos llanos y diseños de superficie simple o doble, tanto en arrozales como en terrenos de secano."
+      },
+      {
+        "title": "Archivos y colaboración entre máquinas",
+        "text": "Configura la elevación con un botón y mide directamente desde el nivelador. Exporta datos para compartir el proyecto entre máquinas, importa diseños AGD de terceros y genera informes PDF para el registro del trabajo."
+      },
+      {
+        "title": "Instalación y asistencia remota",
+        "text": "La antena GNSS integra el sensor de actitud y el módulo de posicionamiento. El sistema admite actualizaciones OTA y asistencia remota para diagnóstico y orientación con el distribuidor."
+      }
+    ],
+    "specs": [
+      [
+        "Terminal",
+        "Pantalla LED de 10.1 pulgadas"
+      ],
+      [
+        "Red móvil",
+        "4G, compatible con 2G/3G"
+      ],
+      [
+        "Posicionamiento",
+        "GPS, GLONASS, Galileo y SBAS"
+      ],
+      [
+        "Diseños de terreno",
+        "Llano, superficie simple y doble"
+      ],
+      [
+        "Intercambio de archivos",
+        "Importación AGD; exportación de datos e informes PDF"
+      ],
+      [
+        "Antena de radio",
+        "433/470 MHz"
+      ],
+      [
+        "Temperatura de operación de radio",
+        "-20 a 65 °C"
+      ],
+      [
+        "VCU: dimensiones",
+        "184.1 × 148 × 34.4 mm"
+      ],
+      [
+        "VCU: alimentación y corriente máxima",
+        "9–36 V; 30 A"
+      ],
+      [
+        "VCU: conector",
+        "64 pines (Aptiv)"
+      ],
+      [
+        "Teclado de mano",
+        "9–36 V; IP67"
+      ],
+      [
+        "Teclado: temperatura de operación",
+        "-40 a 85 °C"
+      ],
+      [
+        "Teclado: durabilidad",
+        "Al menos 1 millón de pulsaciones"
+      ]
+    ],
+    "notes": [
+      "El folleto indica que el AT2 puede incorporar la función de nivelación mediante un paquete adicional. Confirma los componentes necesarios para tu maquinaria."
+    ],
+    "source": "/fichas/fjd-al02.pdf",
+    "specSource": "/fichas/fjd-al02.pdf",
+    "pdfDescription": "Folleto oficial FJDynamics en español · 4 páginas."
+  },
+  {
+    "id": "fjd-ats",
+    "title": "FJD ATS",
+    "brand": "fjdynamics",
+    "category": "PULVERIZACIÓN DE PRECISIÓN",
+    "summary": "Sistema de pulverización terrestre de precisión autoguiada, con control automático de secciones y caudal para una aplicación uniforme.",
+    "images": [
+      {
+        "src": "/images/fjd-official/fjd-ats-campo.webp",
+        "caption": "FJD ATS en trabajo de campo"
+      },
+      {
+        "src": "/images/fjd-official/fjd-ats-componentes.webp",
+        "caption": "Componentes del FJD ATS"
+      }
+    ],
+    "metrics": [
+      [
+        "2.5 cm",
+        "PRECISIÓN DE GUIADO"
+      ],
+      [
+        "1–7",
+        "SECCIONES DE PLUMA"
+      ],
+      [
+        "0–200 l/min",
+        "CAUDAL DE VÁLVULA"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Control automático de secciones",
+        "text": "Activa y desactiva las secciones del pulverizador al entrar o salir de áreas ya trabajadas. La planificación de rutas y el control de secciones ayudan a reducir superposiciones, omisiones y aplicación innecesaria de agroquímicos."
+      },
+      {
+        "title": "Caudal según la velocidad",
+        "text": "Regula el flujo según la velocidad del vehículo y la tasa de aplicación objetivo para mantener la dosis por unidad de superficie. Permite ajustar el volumen objetivo en tiempo real y conservar registros de las operaciones."
+      },
+      {
+        "title": "Autoguiado y modos de trabajo",
+        "text": "El folleto indica una precisión de guiado de 2.5 cm para reducir superposiciones y omisiones. Permite reutilizar rutas anteriores y cambiar con un toque entre control manual, semiautomático y automático de secciones y flujo."
+      },
+      {
+        "title": "Configuraciones ATS-C y ATS-V",
+        "text": "ATS-C es el controlador de pulverizador de precisión; ATS-V es el sistema de pulverización de precisión con válvula integrada. La configuración se selecciona según el pulverizador y los componentes necesarios."
+      }
+    ],
+    "specs": [
+      [
+        "Terminal: dimensiones",
+        "275 × 180 × 40 mm"
+      ],
+      [
+        "Terminal: alimentación",
+        "9–36 V"
+      ],
+      [
+        "Terminal: red y protección",
+        "4G/3G/2G; IP65"
+      ],
+      [
+        "Receptor GNSS",
+        "162 × 64.5 mm; IP66"
+      ],
+      [
+        "Constelaciones GNSS",
+        "GPS, GLONASS, BDS, Galileo y QZSS"
+      ],
+      [
+        "Volante eléctrico",
+        "410 × 410 × 135 mm; 12/24 V"
+      ],
+      [
+        "Torque máximo del volante",
+        "20 Nm (12 V) / 30 Nm (24 V)"
+      ],
+      [
+        "Controlador: voltaje nominal",
+        "12/24 V"
+      ],
+      [
+        "Controlador: válvulas eléctricas",
+        "3 A / 12 V"
+      ],
+      [
+        "Señal de presión",
+        "0–10 V o 0–20 mA"
+      ],
+      [
+        "Señal de flujo",
+        "0–10 kHz"
+      ],
+      [
+        "Comunicación del controlador",
+        "CAN"
+      ],
+      [
+        "Protección del controlador",
+        "IP67"
+      ],
+      [
+        "Válvula integrada: alimentación",
+        "12 V"
+      ],
+      [
+        "Válvula integrada: presión",
+        "20 bar"
+      ],
+      [
+        "Válvula integrada: caudal",
+        "0–200 l/min"
+      ],
+      [
+        "Secciones de pluma",
+        "1–7"
+      ]
+    ],
+    "notes": [
+      "Los valores de caudal, presión y número de secciones corresponden a la válvula integrada del folleto. Confirma la configuración ATS-C o ATS-V y la compatibilidad con tu pulverizador.",
+      "La precisión de guiado depende de las condiciones de recepción y de las correcciones disponibles."
+    ],
+    "source": "/fichas/fjd-ats.pdf",
+    "specSource": "/fichas/fjd-ats.pdf",
+    "pdfDescription": "Folleto oficial FJDynamics en español · 4 páginas."
   }
 ]

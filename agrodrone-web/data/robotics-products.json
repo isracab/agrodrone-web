@@ -1,0 +1,212 @@
+[
+  {
+    "id": "unitree-go2w",
+    "title": "Unitree Go2-W",
+    "category": "ROBOT CUADRÚPEDO CON RUEDAS",
+    "summary": "Movilidad sobre patas y ruedas para explorar entornos y desarrollar proyectos de robótica móvil.",
+    "metrics": [
+      [
+        "2.5 m/s",
+        "VELOCIDAD"
+      ],
+      [
+        "18 kg",
+        "PESO APROX."
+      ],
+      [
+        "1.5–3 h",
+        "AUTONOMÍA"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Movilidad híbrida",
+        "text": "Integra motores en las ruedas y neumáticos de 7 pulgadas para combinar rodamiento con desplazamiento articulado."
+      },
+      {
+        "title": "Percepción y desarrollo",
+        "text": "Incluye LiDAR 3D y cámara gran angular. Admite desarrollo secundario y módulos de cómputo adicionales según configuración."
+      }
+    ],
+    "specs": [
+      [
+        "Dimensiones de pie",
+        "70 × 43 × 50 cm"
+      ],
+      [
+        "Peso con batería",
+        "Aproximadamente 18 kg"
+      ],
+      [
+        "Carga de referencia",
+        "Aproximadamente 8 kg; máximo publicado de 12 kg"
+      ],
+      [
+        "Velocidad",
+        "0–2.5 m/s"
+      ],
+      [
+        "Pendiente máxima publicada",
+        "35°"
+      ],
+      [
+        "Neumáticos",
+        "7 pulgadas, neumáticos"
+      ],
+      [
+        "Batería",
+        "15,000 mAh"
+      ],
+      [
+        "Autonomía publicada",
+        "1.5–3 horas"
+      ]
+    ],
+    "source": "https://www.unitree.com/go2-w/",
+    "images": [
+      {
+        "src": "/images/catalog/unitree-go2w.webp",
+        "alt": "Unitree Go2-W · imagen oficial"
+      }
+    ],
+    "notes": [
+      "La autonomía y movilidad varían con la carga y el terreno. La integración para inspección requiere definir sensores, software y alcance del proyecto."
+    ]
+  },
+  {
+    "id": "unitree-go2-edu",
+    "title": "Unitree Go2 EDU · U1",
+    "category": "ROBOT CUADRÚPEDO PARA DESARROLLO",
+    "summary": "Plataforma educativa para investigación, programación e integración de soluciones de robótica móvil.",
+    "metrics": [
+      [
+        "4D LiDAR",
+        "PERCEPCIÓN"
+      ],
+      [
+        "15 kg",
+        "PESO APROX."
+      ],
+      [
+        "EDU",
+        "DESARROLLO"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Una base para investigar",
+        "text": "La familia Go2 EDU admite desarrollo secundario, cámara de profundidad y opciones de cómputo para experimentar con percepción y navegación."
+      },
+      {
+        "title": "Configuración EDU-U1",
+        "text": "El catálogo lo identifica como GO2EDUU1. La información mostrada corresponde a la familia EDU oficial; Tello confirmará los componentes y capacidades concretos del paquete U1."
+      }
+    ],
+    "specs": [
+      [
+        "Dimensiones de pie",
+        "70 × 31 × 40 cm"
+      ],
+      [
+        "Peso con batería",
+        "Aproximadamente 15 kg"
+      ],
+      [
+        "Percepción",
+        "LiDAR 4D y cámara gran angular"
+      ],
+      [
+        "Batería EDU de referencia",
+        "15,000 mAh"
+      ],
+      [
+        "Autonomía EDU de referencia",
+        "Aproximadamente 2–4 horas"
+      ],
+      [
+        "Desarrollo secundario",
+        "Admitido en la versión EDU"
+      ]
+    ],
+    "source": "https://www.unitree.com/go2/",
+    "images": [
+      {
+        "src": "/images/catalog/unitree-go2-edu.webp",
+        "alt": "Familia Unitree Go2 · imagen de referencia oficial"
+      }
+    ],
+    "notes": [
+      "Las especificaciones de la familia EDU no garantizan que todos los módulos estén incluidos en el paquete U1. Confirma la configuración con el ingeniero Tello."
+    ]
+  },
+  {
+    "id": "aeroclean-t50",
+    "title": "AeroClean T50",
+    "category": "SISTEMA DE LIMPIEZA AÉREA",
+    "summary": "Accesorio de lavado a presión con suministro de agua desde tierra para limpiar superficies elevadas con un dron compatible.",
+    "metrics": [
+      [
+        "20 MPa",
+        "PRESIÓN MÁX."
+      ],
+      [
+        "AGUA",
+        "SUMINISTRO DESDE TIERRA"
+      ],
+      [
+        "MODULAR",
+        "SISTEMA DE LAVADO"
+      ]
+    ],
+    "sections": [
+      {
+        "title": "Limpieza desde el aire",
+        "text": "El sistema dirige agua a presión sobre fachadas y otras superficies. El suministro por manguera reduce la necesidad de transportar agua a bordo."
+      },
+      {
+        "title": "Seleccionar la versión adecuada",
+        "text": "Foxtech publica AeroClean P3 (T50) para Matrice 400 con presión ajustable hasta 20 MPa. Las versiones y cifras de rendimiento cambian; Tello confirmará la configuración que corresponde al catálogo."
+      },
+      {
+        "title": "Planificar el conjunto",
+        "text": "La cotización debe definir dron, bomba, manguera, boquillas y tratamiento de agua. El suministro continuo de agua no elimina la necesidad de gestionar la batería de vuelo."
+      }
+    ],
+    "specs": [
+      [
+        "Tipo de equipo",
+        "Sistema de lavado aéreo; no es un dron independiente"
+      ],
+      [
+        "Presión máxima publicada",
+        "20 MPa ajustable en la versión consultada"
+      ],
+      [
+        "Integración de referencia",
+        "DJI Matrice 400"
+      ],
+      [
+        "Aplicaciones",
+        "Fachadas, vidrio y superficies elevadas"
+      ],
+      [
+        "Configuración del catálogo",
+        "Versión, alcance y equipo incluido por confirmar"
+      ]
+    ],
+    "source": "https://www.foxtechuav.com/tethered-drone-cleaning-system-for-dji-drones-600-h-12mpa-aeroclean-p3-t50.html",
+    "images": [
+      {
+        "src": "/images/catalog/aeroclean-t50.webp",
+        "alt": "AeroClean P3 (T50) en limpieza · imagen de Foxtech"
+      },
+      {
+        "src": "/images/catalog/aeroclean-t50-equipo.webp",
+        "alt": "Sistema AeroClean P3 (T50) montado en un dron"
+      }
+    ],
+    "notes": [
+      "El rendimiento, la altura de trabajo y la compatibilidad dependen de la versión. Confirma con Tello la configuración del catálogo y los componentes incluidos antes de cotizar."
+    ]
+  }
+]

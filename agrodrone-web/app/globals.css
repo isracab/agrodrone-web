@@ -2370,3 +2370,20 @@ body:has(.cookie-banner) .floating-whatsapp { visibility: hidden; }
 .promotion-poster { margin: 0; min-width: 0; }
 .promotion-poster figcaption { margin-top: 10px; color: #bdcabc; font-size: .875rem; }
 .promotion-poster .promotion-art:focus-visible { outline: 3px solid var(--lime); outline-offset: 5px; }
+
+/* Catalog photography retains the complete equipment in each frame. */
+.side-controls .contain-slide > img { object-fit: contain; }
+.robotics-intro { padding-top: clamp(3rem, 7vw, 6rem); padding-bottom: 2rem; }
+.robotics-intro p { max-width: 44rem; }
+.navigation-robotics { font-weight: 650; white-space: nowrap; }
+
+@media (min-width: 801px) { .solution-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.enterprise-picker { padding-top: 2.5rem; padding-bottom: 1rem; }
+.enterprise-picker label { display: block; font-size: 1.2rem; font-weight: 700; margin-bottom: .8rem; }
+.enterprise-select-wrap { position: relative; max-width: 48rem; }
+.enterprise-select-wrap select { appearance: none; width: 100%; min-height: 3.5rem; padding: .9rem 3rem .9rem 1rem; border: 1px solid #69835e; border-radius: 6px; background: #182b1c; color: #fff; font: inherit; font-size: 1rem; }
+.enterprise-select-wrap svg { position: absolute; right: 1rem; top: 50%; width: 1.3rem; height: 1.3rem; transform: translateY(-50%); fill: none; stroke: #b7e66b; stroke-width: 2; pointer-events: none; }
+.enterprise-select-wrap select:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
+.enterprise-picker p { margin-top: .75rem; }
+#equipos-enterprise { scroll-margin-top: 110px; }

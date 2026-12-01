@@ -36,7 +36,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="es-MX">
+    <html lang="es-MX" data-scroll-behavior="smooth">
       <body style={{ "--studio-background": `url("${publicPath("/images/neutral-studio.webp")}")` } as CSSProperties}>
         <a className="skip-link" href="#contenido">
           Saltar al contenido

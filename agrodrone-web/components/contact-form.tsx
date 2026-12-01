@@ -1,4 +1,6 @@
 "use client";
+import enterpriseProducts from "@/data/enterprise-products.json";
+import roboticsProducts from "@/data/robotics-products.json";
 import { publicPath } from "@/lib/site-path";
 import { useState } from "react";
 import { salesWhatsAppUrl } from "@/lib/sales";
@@ -38,18 +40,10 @@ export function ContactForm() {
       <select id="equipo" name="equipo">
         <option>Necesito asesoría</option>
         {[
-          "Agras T100",
-          "Agras T70P",
-          "Agras T55",
-          "Agras T25P",
-          "Serie Matrice 4",
-          "DJI Dock 3",
-          "Zenmuse L3",
-          "Matrice 400",
-          "Matrice 5T",
-          "FJD AT2",
-          "FJD AT2 MAX",
-          "Mavic 3T",
+          "Agras T100", "Agras T70P", "Agras T55", "Agras T25P",
+          ...enterpriseProducts.map(p => p.title), "DJI Mavic 3T",
+          "FJD AT2", "FJD AT2 MAX", "FJD AL02", "FJD ATS",
+          ...roboticsProducts.map(p => p.title),
         ].map((p) => (
           <option key={p}>{p}</option>
         ))}
