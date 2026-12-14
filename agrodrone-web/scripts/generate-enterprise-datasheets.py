@@ -68,9 +68,11 @@ def models():
   yield p
 if __name__=='__main__':
  import argparse
- parser=argparse.ArgumentParser();parser.add_argument('--model');args=parser.parse_args()
+ parser=argparse.ArgumentParser();parser.add_argument('--model');parser.add_argument('--review',action='store_true');args=parser.parse_args()
  for p in models():
   if args.model and p['id']!=args.model:continue
   filename=Path(p['pdf']).name;path=OUT/filename;c=canvas.Canvas(str(path),pagesize=(W,H),pageCompression=1)
   c.setTitle(p['title']+' - Ficha técnica Agrodrone');c.setAuthor('Agrodrone México');c.setSubject('Funciones, especificaciones oficiales DJI y asesoría del Ing. Tello Abarca');c._doc.Catalog.Lang=PDFString('es-MX');c.setViewerPreference('DisplayDocTitle','true')
-  cover(c,p);specs_page(c,p);c.save();shutil.copy2(path,ROOT/'public/fichas'/filename);print(filename)
+  cover(c,p);specs_page(c,p);c.save()
+  if not args.review:shutil.copy2(path,ROOT/'public/fichas'/filename)
+  print(path)
